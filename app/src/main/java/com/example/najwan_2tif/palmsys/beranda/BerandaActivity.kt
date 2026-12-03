@@ -17,9 +17,11 @@ import androidx.recyclerview.widget.GridLayoutManager
 import com.example.najwan_2tif.R
 import com.example.najwan_2tif.databinding.ActivityBerandaBinding
 import com.example.najwan_2tif.databinding.ItemTransaksiBinding
+import com.example.najwan_2tif.palmsys.kebun.KebunActivity
 import com.example.najwan_2tif.palmsys.komponen.LiquidGlassNav
 import com.example.najwan_2tif.palmsys.penjualan.CatatPenjualanActivity
 import com.example.najwan_2tif.palmsys.profil.ProfilActivity
+import com.example.najwan_2tif.palmsys.transaksi.Transaksi
 import com.example.najwan_2tif.palmsys.transaksi.TransaksiActivity
 import com.example.najwan_2tif.palmsys.util.BaseActivity
 import com.example.najwan_2tif.palmsys.util.formatRupiah
@@ -130,7 +132,7 @@ class BerandaActivity : BaseActivity() {
                     false
                 }
                 TAB_KEBUN -> {
-                    segeraHadir(getString(R.string.nav_kebun))
+                    bukaKebun()
                     false
                 }
                 else -> {
@@ -181,7 +183,7 @@ class BerandaActivity : BaseActivity() {
             MenuBeranda(R.drawable.ic_receipt, R.string.beranda_menu_pengeluaran,
                 R.color.tile_peach, R.color.tile_peach_bg) { segeraHadir(getString(R.string.beranda_menu_pengeluaran)) },
             MenuBeranda(R.drawable.ic_park, R.string.beranda_menu_blok_kebun,
-                R.color.tile_blue, R.color.tile_blue_bg) { segeraHadir(getString(R.string.beranda_menu_blok_kebun)) },
+                R.color.tile_blue, R.color.tile_blue_bg) { bukaKebun() },
             MenuBeranda(R.drawable.ic_calculator, R.string.beranda_menu_kalkulator,
                 R.color.tile_purple, R.color.tile_purple_bg) { segeraHadir(getString(R.string.beranda_menu_kalkulator)) },
             MenuBeranda(R.drawable.ic_calendar, R.string.beranda_menu_jadwal_pupuk,
@@ -195,6 +197,10 @@ class BerandaActivity : BaseActivity() {
         )
         binding.daftarMenu.layoutManager = GridLayoutManager(this, 4)
         binding.daftarMenu.adapter = MenuBerandaAdapter(daftarMenu)
+    }
+
+    private fun bukaKebun() {
+        startActivity(Intent(this, KebunActivity::class.java))
     }
 
     private fun bukaSemuaTransaksi() {

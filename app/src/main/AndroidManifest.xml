@@ -60,6 +60,19 @@
             android:exported="false"
             android:theme="@style/Theme.PalmSys" />
 
+        <!-- 3c. Kebun: daftar blok kebun (dari tab Kebun / menu Blok Kebun) -->
+        <activity
+            android:name=".palmsys.kebun.KebunActivity"
+            android:exported="false"
+            android:theme="@style/Theme.PalmSys" />
+
+        <!-- 3d. Form tambah / ubah blok kebun -->
+        <activity
+            android:name=".palmsys.kebun.FormBlokActivity"
+            android:exported="false"
+            android:theme="@style/Theme.PalmSys"
+            android:windowSoftInputMode="adjustResize" />
+
         <!-- 4. Profil (dari tab Profil di navigasi bawah) -->
         <activity
             android:name=".palmsys.profil.ProfilActivity"

@@ -11,7 +11,6 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.updatePadding
 import com.example.najwan_2tif.R
 import com.example.najwan_2tif.databinding.ActivityTransaksiBinding
-import com.example.najwan_2tif.palmsys.beranda.Transaksi
 import com.example.najwan_2tif.palmsys.util.BaseActivity
 import com.example.najwan_2tif.palmsys.util.formatRupiah
 import com.example.najwan_2tif.palmsys.util.formatRupiahBertanda

@@ -8,7 +8,6 @@ import android.view.ViewGroup
 import android.widget.BaseAdapter
 import com.example.najwan_2tif.R
 import com.example.najwan_2tif.databinding.ItemTransaksiBinding
-import com.example.najwan_2tif.palmsys.beranda.Transaksi
 import com.example.najwan_2tif.palmsys.util.formatRupiahBertanda
 
 /**

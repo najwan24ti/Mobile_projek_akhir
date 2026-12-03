@@ -14,10 +14,13 @@ import com.example.najwan_2tif.R
 import com.example.najwan_2tif.databinding.ActivityProfilBinding
 import com.example.najwan_2tif.palmsys.auth.LoginActivity
 import com.example.najwan_2tif.palmsys.auth.PenyimpananAkun
+import com.example.najwan_2tif.palmsys.kebun.KebunActivity
+import com.example.najwan_2tif.palmsys.kebun.PenyimpananKebun
 import com.example.najwan_2tif.palmsys.pengaturan.PengaturanActivity
 import com.example.najwan_2tif.palmsys.pengaturan.Tema
 import com.example.najwan_2tif.palmsys.util.BaseActivity
 import com.example.najwan_2tif.palmsys.util.atur
+import com.example.najwan_2tif.palmsys.util.formatDesimal
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 
 class ProfilActivity : BaseActivity() {
@@ -65,6 +68,20 @@ class ProfilActivity : BaseActivity() {
         }
     }
 
+    /** Jumlah blok & luas diambil dari halaman Kebun, diperbarui setiap kembali ke Profil. */
+    override fun onResume() {
+        super.onResume()
+        tampilkanRingkasanKebun()
+    }
+
+    private fun tampilkanRingkasanKebun() {
+        val blok = PenyimpananKebun.semua(this)
+        binding.txtBlok.text = blok.size.toString()
+        if (blok.isNotEmpty()) {
+            binding.txtLuas.text = getString(R.string.profil_luas_format, formatDesimal(blok.sumOf { it.luasHa }))
+        }
+    }
+
     private fun tampilkanMenu() {
         // Akun
         binding.menuEditProfil.atur(R.drawable.ic_edit, R.string.profil_edit,
@@ -72,7 +89,9 @@ class ProfilActivity : BaseActivity() {
         binding.menuKataSandi.atur(R.drawable.ic_lock, R.string.profil_kata_sandi,
             R.color.tile_purple, R.color.tile_purple_bg) { segeraHadir(R.string.profil_kata_sandi) }
         binding.menuDataKebun.atur(R.drawable.ic_park, R.string.profil_data_kebun,
-            R.color.tile_green, R.color.tile_green_bg) { segeraHadir(R.string.profil_data_kebun) }
+            R.color.tile_green, R.color.tile_green_bg) {
+            startActivity(Intent(this, KebunActivity::class.java))
+        }
 
         // Pengaturan: keduanya membuka halaman Pengaturan
         val tema = Tema.aktif(this)
