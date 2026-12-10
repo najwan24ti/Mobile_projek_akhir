@@ -4,6 +4,8 @@
 
     <!-- Untuk mengecek sinyal di halaman Catat Penjualan -->
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- Untuk terhubung ke database Supabase -->
+    <uses-permission android:name="android.permission.INTERNET" />
 
     <application
         android:allowBackup="true"
@@ -59,6 +61,13 @@
             android:name=".palmsys.transaksi.TransaksiActivity"
             android:exported="false"
             android:theme="@style/Theme.PalmSys" />
+
+        <!-- 3b-2. Form tambah / ubah transaksi -->
+        <activity
+            android:name=".palmsys.transaksi.FormTransaksiActivity"
+            android:exported="false"
+            android:theme="@style/Theme.PalmSys"
+            android:windowSoftInputMode="adjustResize" />
 
         <!-- 3c. Kebun: daftar blok kebun (dari tab Kebun / menu Blok Kebun) -->
         <activity

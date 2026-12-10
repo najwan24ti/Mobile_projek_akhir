@@ -6,6 +6,7 @@ import android.graphics.Color
 import android.net.ConnectivityManager
 import android.net.NetworkCapabilities
 import android.os.Bundle
+import android.view.View
 import android.widget.Toast
 import androidx.activity.SystemBarStyle
 import androidx.activity.enableEdgeToEdge
@@ -16,7 +17,11 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.isVisible
 import androidx.core.widget.doAfterTextChanged
 import com.example.najwan_2tif.R
+import com.example.najwan_2tif.databinding.ItemChipBlokBinding
+import com.example.najwan_2tif.palmsys.auth.Sesi
+import com.example.najwan_2tif.palmsys.supabase.BlokKebunService
 import com.example.najwan_2tif.palmsys.util.BaseActivity
+import com.example.najwan_2tif.palmsys.util.panggilSupabase
 import com.example.najwan_2tif.databinding.ActivityCatatPenjualanBinding
 import com.example.najwan_2tif.palmsys.util.LOCALE_ID
 import com.example.najwan_2tif.palmsys.util.formatAngka
@@ -115,6 +120,22 @@ class CatatPenjualanActivity : BaseActivity() {
         binding.btnSimpan.setOnClickListener { simpan() }
 
         isiNilaiAwal()
+        muatPilihanBlok()
+    }
+
+    /** Pilihan blok diambil dari tabel blok_kebun milik pengguna (kalau belum ada, pakai Blok A–C contoh). */
+    private fun muatPilihanBlok() {
+        panggilSupabase {
+            val daftarBlok = BlokKebunService.semua(Sesi.idPengguna(this))
+            if (daftarBlok.isEmpty()) return@panggilSupabase
+            binding.chipBlok.removeAllViews()
+            daftarBlok.forEach { blok ->
+                val chip = ItemChipBlokBinding.inflate(layoutInflater, binding.chipBlok, false).root
+                chip.id = View.generateViewId()
+                chip.text = blok.nama
+                binding.chipBlok.addView(chip)
+            }
+        }
     }
 
     private fun isiNilaiAwal() {
@@ -227,7 +248,8 @@ class CatatPenjualanActivity : BaseActivity() {
 
         val hasil = Intent()
             .putExtra(EXTRA_JUDUL, getString(R.string.penjualan_judul_transaksi, blok.joinToString(", ")))
-            .putExtra(EXTRA_KETERANGAN, "${formatTanggal(POLA_TANGGAL_PENDEK)} · ${formatAngka(h.beratBersih)} kg")
+            .putExtra(EXTRA_KETERANGAN, "${formatAngka(h.beratBersih)} kg · $pembeli")
+            .putExtra(EXTRA_TANGGAL, formatTanggal(POLA_TANGGAL_DATABASE))
             .putExtra(EXTRA_TOTAL, h.total)
         setResult(RESULT_OK, hasil)
         Toast.makeText(this, R.string.penjualan_tersimpan, Toast.LENGTH_SHORT).show()
@@ -254,13 +276,14 @@ class CatatPenjualanActivity : BaseActivity() {
         const val EXTRA_JUDUL = "extra_judul"
         const val EXTRA_KETERANGAN = "extra_keterangan"
         const val EXTRA_TOTAL = "extra_total"
+        const val EXTRA_TANGGAL = "extra_tanggal"
 
         const val HARGA_HARI_INI = 3_250L
         const val PEMBELI_DEFAULT = "RAM Api-Api"
         private const val SORTASI_DEFAULT = "2"
 
         private const val POLA_TANGGAL_PANJANG = "EEEE, d MMMM yyyy"
-        private const val POLA_TANGGAL_PENDEK = "d MMM"
+        private const val POLA_TANGGAL_DATABASE = "yyyy-MM-dd"
     }
 }
 

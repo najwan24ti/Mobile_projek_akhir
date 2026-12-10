@@ -13,10 +13,16 @@ import androidx.core.view.WindowInsetsCompat
 import androidx.core.widget.doAfterTextChanged
 import com.example.najwan_2tif.R
 import com.example.najwan_2tif.databinding.ActivityDaftarBinding
+import com.example.najwan_2tif.palmsys.supabase.SupabaseException
+import com.example.najwan_2tif.palmsys.supabase.UserService
 import com.example.najwan_2tif.palmsys.util.BaseActivity
+import com.example.najwan_2tif.palmsys.util.panggilSupabase
 import com.google.android.material.textfield.TextInputLayout
 
-/** Halaman registrasi akun baru. Setelah berhasil, kembali ke Login dengan akun sudah terisi. */
+/**
+ * Halaman registrasi akun baru (Register → INSERT ke tabel users di Supabase).
+ * Setelah berhasil, kembali ke Login dengan akun sudah terisi.
+ */
 class DaftarActivity : BaseActivity() {
     private lateinit var binding: ActivityDaftarBinding
 
@@ -80,9 +86,6 @@ class DaftarActivity : BaseActivity() {
         }
         cek(binding.layoutNama, nama.length >= 3, R.string.daftar_error_nama)
         cek(binding.layoutAkun, akunValid(akun), R.string.daftar_error_akun)
-        if (akunValid(akun)) {
-            cek(binding.layoutAkun, !PenyimpananAkun.sudahTerdaftar(this, akun), R.string.daftar_error_akun_terdaftar)
-        }
         cek(binding.layoutLokasi, lokasi.isNotEmpty(), R.string.daftar_error_lokasi)
         cek(binding.layoutLuas, (luas.toDoubleOrNull() ?: 0.0) > 0.0, R.string.daftar_error_luas)
         cek(binding.layoutSandi, sandi.length >= 6, R.string.daftar_error_sandi)
@@ -94,13 +97,20 @@ class DaftarActivity : BaseActivity() {
             return
         }
 
-        PenyimpananAkun.daftar(
-            this,
-            Akun(nama, akun, lokasi, luas, PenyimpananAkun.hash(sandi))
-        )
-        Toast.makeText(this, R.string.daftar_berhasil, Toast.LENGTH_SHORT).show()
-        setResult(RESULT_OK, Intent().putExtra(EXTRA_AKUN, akun))
-        finish()
+        // REGISTER: simpan akun baru ke tabel users di Supabase
+        panggilSupabase(muat = binding.progresDaftar, tombol = binding.btnDaftar) {
+            try {
+                UserService.daftar(nama, akun, lokasi, luas.toDouble(), sandi)
+            } catch (e: SupabaseException) {
+                // 409 = akun sudah ada (kolom akun dibuat unik di database)
+                if (!e.dataKembar) throw e
+                binding.layoutAkun.error = getString(R.string.daftar_error_akun_terdaftar)
+                return@panggilSupabase
+            }
+            Toast.makeText(this, R.string.daftar_berhasil, Toast.LENGTH_SHORT).show()
+            setResult(RESULT_OK, Intent().putExtra(EXTRA_AKUN, akun))
+            finish()
+        }
     }
 
     /** Email yang benar, atau nomor HP Indonesia (08… / 628… / +628…, 10–14 digit). */

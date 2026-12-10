@@ -1,128 +1,159 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<!-- Halaman Semua Transaksi: ringkasan + daftar (ListView) dari tabel transaksi + tombol tambah -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/bg_halaman"
-    android:orientation="vertical"
     tools:context=".palmsys.transaksi.TransaksiActivity">
 
-    <com.google.android.material.appbar.MaterialToolbar
-        android:id="@+id/toolbar"
-        android:layout_width="match_parent"
-        android:layout_height="?attr/actionBarSize"
-        android:background="@android:color/transparent"
-        app:navigationContentDescription="@string/kembali"
-        app:navigationIcon="@drawable/ic_arrow_back"
-        app:navigationIconTint="@color/palm_text"
-        app:title="@string/transaksi_judul"
-        app:titleTextColor="@color/palm_text" />
-
-    <!-- Ringkasan pemasukan & pengeluaran -->
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:layout_marginHorizontal="20dp"
-        android:background="@drawable/bg_saldo_card"
-        android:baselineAligned="false"
-        android:elevation="4dp"
-        android:orientation="horizontal"
-        android:padding="16dp">
+        android:layout_height="match_parent"
+        android:orientation="vertical">
 
-        <LinearLayout
-            android:layout_width="0dp"
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            android:background="@android:color/transparent"
+            app:navigationContentDescription="@string/kembali"
+            app:navigationIcon="@drawable/ic_arrow_back"
+            app:navigationIconTint="@color/palm_text"
+            app:title="@string/transaksi_judul"
+            app:titleTextColor="@color/palm_text" />
+
+        <!-- Loading saat mengambil data dari Supabase -->
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/progresMuat"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginEnd="6dp"
-            android:layout_weight="1"
-            android:background="@drawable/bg_saldo_item"
-            android:orientation="vertical"
-            android:padding="10dp">
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginBottom="8dp"
+            android:indeterminate="true"
+            android:visibility="gone"
+            app:indicatorColor="?attr/warnaUtamaGelap"
+            app:trackCornerRadius="4dp" />
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:alpha="0.9"
-                android:drawablePadding="4dp"
-                android:gravity="center_vertical"
-                android:text="@string/transaksi_pemasukan"
-                android:textColor="@color/white"
-                android:textSize="11sp"
-                app:drawableStartCompat="@drawable/ic_trending_up"
-                app:drawableTint="@color/white" />
+        <!-- Ringkasan pemasukan & pengeluaran -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="20dp"
+            android:background="@drawable/bg_saldo_card"
+            android:baselineAligned="false"
+            android:elevation="4dp"
+            android:orientation="horizontal"
+            android:padding="16dp">
 
-            <TextView
-                android:id="@+id/txtPemasukan"
-                android:layout_width="wrap_content"
+            <LinearLayout
+                android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="2dp"
-                android:textColor="@color/white"
-                android:textSize="15sp"
-                android:textStyle="bold"
-                tools:text="Rp 30.686.000" />
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_saldo_item"
+                android:orientation="vertical"
+                android:padding="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:alpha="0.9"
+                    android:drawablePadding="4dp"
+                    android:gravity="center_vertical"
+                    android:text="@string/transaksi_pemasukan"
+                    android:textColor="@color/white"
+                    android:textSize="11sp"
+                    app:drawableStartCompat="@drawable/ic_trending_up"
+                    app:drawableTint="@color/white" />
+
+                <TextView
+                    android:id="@+id/txtPemasukan"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textColor="@color/white"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    tools:text="Rp 30.686.000" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:background="@drawable/bg_saldo_item"
+                android:orientation="vertical"
+                android:padding="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:alpha="0.9"
+                    android:drawablePadding="4dp"
+                    android:gravity="center_vertical"
+                    android:text="@string/transaksi_pengeluaran"
+                    android:textColor="@color/white"
+                    android:textSize="11sp"
+                    app:drawableStartCompat="@drawable/ic_trending_down"
+                    app:drawableTint="@color/white" />
+
+                <TextView
+                    android:id="@+id/txtPengeluaran"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:textColor="@color/white"
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    tools:text="Rp 4.535.000" />
+            </LinearLayout>
         </LinearLayout>
 
-        <LinearLayout
-            android:layout_width="0dp"
+        <TextView
+            android:id="@+id/txtJumlah"
+            style="@style/PalmSysJudulBagian"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginStart="6dp"
+            android:layout_marginStart="24dp"
+            tools:text="7 transaksi" />
+
+        <!-- Daftar transaksi: ListView yang diisi TransaksiAdapter (CustomAdapter) -->
+        <ListView
+            android:id="@+id/daftarTransaksi"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
             android:layout_weight="1"
-            android:background="@drawable/bg_saldo_item"
-            android:orientation="vertical"
-            android:padding="10dp">
+            android:clipToPadding="false"
+            android:divider="@color/palm_line"
+            android:dividerHeight="1dp"
+            android:paddingHorizontal="20dp"
+            tools:listitem="@layout/item_transaksi" />
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:alpha="0.9"
-                android:drawablePadding="4dp"
-                android:gravity="center_vertical"
-                android:text="@string/transaksi_pengeluaran"
-                android:textColor="@color/white"
-                android:textSize="11sp"
-                app:drawableStartCompat="@drawable/ic_trending_down"
-                app:drawableTint="@color/white" />
-
-            <TextView
-                android:id="@+id/txtPengeluaran"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="2dp"
-                android:textColor="@color/white"
-                android:textSize="15sp"
-                android:textStyle="bold"
-                tools:text="Rp 4.535.000" />
-        </LinearLayout>
+        <TextView
+            android:id="@+id/txtKosong"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="@string/transaksi_kosong"
+            android:textColor="@color/palm_text_muted"
+            android:visibility="gone" />
     </LinearLayout>
 
-    <TextView
-        android:id="@+id/txtJumlah"
-        style="@style/PalmSysJudulBagian"
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:id="@+id/btnTambah"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginStart="24dp"
-        tools:text="7 transaksi" />
-
-    <!-- Daftar transaksi: ListView yang diisi TransaksiAdapter (CustomAdapter) -->
-    <ListView
-        android:id="@+id/daftarTransaksi"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
-        android:clipToPadding="false"
-        android:divider="@color/palm_line"
-        android:dividerHeight="1dp"
-        android:paddingHorizontal="20dp"
-        tools:listitem="@layout/item_transaksi" />
-
-    <TextView
-        android:id="@+id/txtKosong"
-        android:layout_width="match_parent"
-        android:layout_height="0dp"
-        android:layout_weight="1"
-        android:gravity="center"
-        android:text="@string/transaksi_kosong"
-        android:textColor="@color/palm_text_muted"
-        android:visibility="gone" />
-</LinearLayout>
+        android:layout_gravity="bottom|end"
+        android:layout_margin="20dp"
+        android:backgroundTint="?attr/warnaUtamaGelap"
+        android:text="@string/transaksi_tambah"
+        android:textColor="@color/white"
+        app:icon="@drawable/ic_add"
+        app:iconTint="@color/white" />
+</FrameLayout>

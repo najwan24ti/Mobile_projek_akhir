@@ -5,19 +5,24 @@ import android.os.Bundle
 import android.widget.Toast
 import androidx.activity.SystemBarStyle
 import androidx.activity.enableEdgeToEdge
+import androidx.core.os.BundleCompat
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.core.view.isVisible
 import androidx.core.widget.doAfterTextChanged
 import com.example.najwan_2tif.R
 import com.example.najwan_2tif.databinding.ActivityFormBlokBinding
+import com.example.najwan_2tif.palmsys.auth.Sesi
+import com.example.najwan_2tif.palmsys.supabase.BlokKebunService
+import com.example.najwan_2tif.palmsys.supabase.SupabaseException
 import com.example.najwan_2tif.palmsys.util.BaseActivity
+import com.example.najwan_2tif.palmsys.util.panggilSupabase
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import java.util.Calendar
 
 /**
  * Form tambah / ubah blok kebun.
- * EXTRA_ID = 0 berarti tambah blok baru, selain itu mengubah blok dengan id tersebut.
+ * Tanpa EXTRA_BLOK = tambah blok baru (CREATE), dengan EXTRA_BLOK = ubah / hapus blok itu (UPDATE / DELETE).
  */
 class FormBlokActivity : BaseActivity() {
     private lateinit var binding: ActivityFormBlokBinding
@@ -40,7 +45,7 @@ class FormBlokActivity : BaseActivity() {
 
         binding.toolbar.setNavigationOnClickListener { finish() }
 
-        blokLama = PenyimpananKebun.cari(this, intent.getLongExtra(EXTRA_ID, 0))
+        blokLama = intent.extras?.let { BundleCompat.getSerializable(it, EXTRA_BLOK, BlokKebun::class.java) }
         blokLama?.let { isiForm(it) }
         binding.toolbar.setTitle(if (blokLama == null) R.string.kebun_tambah_judul else R.string.kebun_ubah_judul)
         binding.btnHapus.isVisible = blokLama != null
@@ -78,12 +83,7 @@ class FormBlokActivity : BaseActivity() {
         val idLama = blokLama?.id ?: 0
 
         var valid = true
-        when {
-            nama.isEmpty() -> { binding.layoutNama.error = getString(R.string.kebun_error_nama); valid = false }
-            PenyimpananKebun.namaDipakai(this, nama, idLama) -> {
-                binding.layoutNama.error = getString(R.string.kebun_error_nama_dipakai); valid = false
-            }
-        }
+        if (nama.isEmpty()) { binding.layoutNama.error = getString(R.string.kebun_error_nama); valid = false }
         if (luas == null || luas <= 0) { binding.layoutLuas.error = getString(R.string.kebun_error_luas); valid = false }
         if (pokok == null || pokok <= 0) { binding.layoutPokok.error = getString(R.string.kebun_error_pokok); valid = false }
         if (tahun == null || tahun !in 1950..tahunIni) {
@@ -91,12 +91,23 @@ class FormBlokActivity : BaseActivity() {
         }
         if (!valid) return
 
-        PenyimpananKebun.simpan(
-            this,
-            BlokKebun(idLama, nama, luas!!, pokok!!, tahun!!, binding.inputCatatan.text.toString().trim())
-        )
-        Toast.makeText(this, getString(R.string.kebun_tersimpan, nama), Toast.LENGTH_SHORT).show()
-        finish()
+        val blok = BlokKebun(idLama, nama, luas!!, pokok!!, tahun!!, binding.inputCatatan.text.toString().trim())
+        panggilSupabase(muat = binding.progresSimpan, tombol = binding.btnSimpan) {
+            try {
+                if (blokLama == null) {
+                    BlokKebunService.tambah(Sesi.idPengguna(this), blok)   // CREATE
+                } else {
+                    BlokKebunService.ubah(blok)                             // UPDATE
+                }
+            } catch (e: SupabaseException) {
+                // 409 = nama blok sudah dipakai (unique user_id + nama di database)
+                if (!e.dataKembar) throw e
+                binding.layoutNama.error = getString(R.string.kebun_error_nama_dipakai)
+                return@panggilSupabase
+            }
+            Toast.makeText(this, getString(R.string.kebun_tersimpan, nama), Toast.LENGTH_SHORT).show()
+            finish()
+        }
     }
 
     private fun konfirmasiHapus() {
@@ -106,14 +117,16 @@ class FormBlokActivity : BaseActivity() {
             .setMessage(R.string.kebun_hapus_pesan)
             .setNegativeButton(R.string.batal, null)
             .setPositiveButton(R.string.kebun_hapus) { _, _ ->
-                PenyimpananKebun.hapus(this, blok.id)
-                Toast.makeText(this, getString(R.string.kebun_terhapus, blok.nama), Toast.LENGTH_SHORT).show()
-                finish()
+                panggilSupabase(muat = binding.progresSimpan, tombol = binding.btnHapus) {
+                    BlokKebunService.hapus(blok.id)                         // DELETE
+                    Toast.makeText(this, getString(R.string.kebun_terhapus, blok.nama), Toast.LENGTH_SHORT).show()
+                    finish()
+                }
             }
             .show()
     }
 
     companion object {
-        const val EXTRA_ID = "extra_id_blok"
+        const val EXTRA_BLOK = "extra_blok"
     }
 }

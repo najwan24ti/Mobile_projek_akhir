@@ -162,6 +162,18 @@
                 android:textStyle="bold"
                 app:cornerRadius="28dp" />
 
+            <!-- Loading saat mengambil / menyimpan data ke Supabase -->
+            <com.google.android.material.progressindicator.LinearProgressIndicator
+                android:id="@+id/progresSimpan"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="24dp"
+                android:layout_marginTop="6dp"
+                android:indeterminate="true"
+                android:visibility="gone"
+                app:indicatorColor="?attr/warnaUtamaGelap"
+                app:trackCornerRadius="4dp" />
+
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnHapus"
                 style="@style/Widget.Material3.Button.TextButton"

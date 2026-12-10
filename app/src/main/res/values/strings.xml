@@ -34,7 +34,7 @@
     <string name="login_error_password">Kata sandi wajib diisi</string>
     <string name="login_success">Selamat datang, %1$s</string>
     <string name="login_forgot_info">Hubungi admin untuk reset kata sandi</string>
-    <string name="login_error_sandi_salah">Kata sandi salah</string>
+    <string name="login_error_sandi_salah">Akun atau kata sandi salah</string>
 
     <!-- Daftar (registrasi) -->
     <string name="daftar_judul">Buat akun baru</string>
@@ -70,10 +70,12 @@
     <string name="beranda_notifikasi">Notifikasi</string>
     <string name="beranda_saldo">Saldo kas kebun</string>
     <string name="beranda_tersinkron">Tersinkron 2 mnt lalu</string>
-    <string name="beranda_pemasukan">Pemasukan Sep</string>
-    <string name="beranda_pemasukan_nilai">Rp 24,68 jt</string>
-    <string name="beranda_pengeluaran">Pengeluaran Sep</string>
-    <string name="beranda_pengeluaran_nilai">Rp 7,42 jt</string>
+    <string name="beranda_pemasukan">Pemasukan bulan ini</string>
+    <string name="beranda_pemasukan_format">Pemasukan %1$s</string>
+    <string name="beranda_pemasukan_nilai">Rp 0</string>
+    <string name="beranda_pengeluaran">Pengeluaran bulan ini</string>
+    <string name="beranda_pengeluaran_format">Pengeluaran %1$s</string>
+    <string name="beranda_pengeluaran_nilai">Rp 0</string>
     <string name="beranda_menu_catat_panen">Catat Panen</string>
     <string name="beranda_menu_pengeluaran">Pengeluaran</string>
     <string name="beranda_menu_blok_kebun">Blok Kebun</string>
@@ -104,7 +106,25 @@
     <string name="transaksi_pemasukan">Total pemasukan</string>
     <string name="transaksi_pengeluaran">Total pengeluaran</string>
     <string name="transaksi_jumlah">%1$d transaksi</string>
-    <string name="transaksi_kosong">Belum ada transaksi</string>
+    <string name="transaksi_kosong">Belum ada transaksi.\nKetuk \u201cTambah transaksi\u201d untuk mulai.</string>
+    <string name="transaksi_tambah">Tambah transaksi</string>
+    <string name="transaksi_tambah_judul">Tambah Transaksi</string>
+    <string name="transaksi_ubah_judul">Ubah Transaksi</string>
+    <string name="transaksi_jenis_pemasukan">Pemasukan</string>
+    <string name="transaksi_jenis_pengeluaran">Pengeluaran</string>
+    <string name="transaksi_judul_isian">Judul transaksi</string>
+    <string name="transaksi_judul_bantuan">Contoh: Beli pupuk NPK, Upah dodos</string>
+    <string name="transaksi_nominal">Nominal</string>
+    <string name="transaksi_tanggal">Tanggal</string>
+    <string name="transaksi_keterangan">Keterangan (opsional)</string>
+    <string name="transaksi_simpan">Simpan Transaksi</string>
+    <string name="transaksi_hapus">Hapus transaksi ini</string>
+    <string name="transaksi_hapus_judul">Hapus \u201c%1$s\u201d?</string>
+    <string name="transaksi_hapus_pesan">Transaksi ini akan dihapus dari database dan tidak bisa dikembalikan.</string>
+    <string name="transaksi_tersimpan">%1$s disimpan</string>
+    <string name="transaksi_terhapus">%1$s dihapus</string>
+    <string name="transaksi_error_judul">Judul wajib diisi</string>
+    <string name="transaksi_error_nominal">Isi nominal lebih dari 0</string>
 
     <!-- Profil -->
     <string name="profil_judul">Profil</string>
@@ -216,7 +236,7 @@ Ketuk “Tambah blok” untuk mulai.</string>
     <string name="kebun_hapus_blok">Hapus blok ini</string>
     <string name="kebun_hapus">Hapus</string>
     <string name="kebun_hapus_judul">Hapus %1$s?</string>
-    <string name="kebun_hapus_pesan">Data blok ini akan dihapus dari HP dan tidak bisa dikembalikan.</string>
+    <string name="kebun_hapus_pesan">Data blok ini akan dihapus dari database dan tidak bisa dikembalikan.</string>
     <string name="kebun_tersimpan">%1$s disimpan</string>
     <string name="kebun_terhapus">%1$s dihapus</string>
     <string name="kebun_error_nama">Nama blok wajib diisi</string>

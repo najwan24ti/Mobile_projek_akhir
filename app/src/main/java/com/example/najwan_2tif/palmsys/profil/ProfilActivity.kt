@@ -13,14 +13,15 @@ import androidx.core.view.isVisible
 import com.example.najwan_2tif.R
 import com.example.najwan_2tif.databinding.ActivityProfilBinding
 import com.example.najwan_2tif.palmsys.auth.LoginActivity
-import com.example.najwan_2tif.palmsys.auth.PenyimpananAkun
+import com.example.najwan_2tif.palmsys.auth.Sesi
 import com.example.najwan_2tif.palmsys.kebun.KebunActivity
-import com.example.najwan_2tif.palmsys.kebun.PenyimpananKebun
 import com.example.najwan_2tif.palmsys.pengaturan.PengaturanActivity
+import com.example.najwan_2tif.palmsys.supabase.BlokKebunService
 import com.example.najwan_2tif.palmsys.pengaturan.Tema
 import com.example.najwan_2tif.palmsys.util.BaseActivity
 import com.example.najwan_2tif.palmsys.util.atur
 import com.example.najwan_2tif.palmsys.util.formatDesimal
+import com.example.najwan_2tif.palmsys.util.panggilSupabase
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 
 class ProfilActivity : BaseActivity() {
@@ -49,36 +50,35 @@ class ProfilActivity : BaseActivity() {
         binding.btnKeluar.setOnClickListener { konfirmasiKeluar() }
     }
 
+    /** Identitas diambil dari sesi login (data tabel users di Supabase). */
     private fun tampilkanIdentitas() {
-        val nama = intent.getStringExtra(EXTRA_NAMA).orEmpty().ifBlank { "Petani" }
+        val pengguna = Sesi.pengguna(this)
+        val nama = pengguna?.nama ?: intent.getStringExtra(EXTRA_NAMA).orEmpty().ifBlank { "Petani" }
         binding.txtNama.text = nama
         binding.txtAvatar.text = nama.split(" ")
             .filter { it.isNotBlank() }
             .take(2)
             .joinToString("") { it.first().uppercase() }
 
-        val akun = intent.getStringExtra(EXTRA_AKUN).orEmpty()
+        val akun = pengguna?.akun ?: intent.getStringExtra(EXTRA_AKUN).orEmpty()
         binding.txtAkun.text = akun
         binding.txtAkun.isVisible = akun.isNotBlank()
 
-        // Kalau akun ini dibuat lewat halaman Daftar, tampilkan lokasi & luas kebun dari data pendaftaran
-        PenyimpananAkun.cari(this, akun)?.let { terdaftar ->
-            binding.txtLokasi.text = terdaftar.lokasi
-            binding.txtLuas.text = getString(R.string.profil_luas_format, terdaftar.luasKebun.replace('.', ','))
+        pengguna?.let {
+            binding.txtLokasi.text = it.lokasi
+            binding.txtLuas.text = getString(R.string.profil_luas_format, formatDesimal(it.luasKebun))
         }
     }
 
-    /** Jumlah blok & luas diambil dari halaman Kebun, diperbarui setiap kembali ke Profil. */
+    /** Jumlah blok & luas diambil dari tabel blok_kebun, diperbarui setiap kembali ke Profil. */
     override fun onResume() {
         super.onResume()
-        tampilkanRingkasanKebun()
-    }
-
-    private fun tampilkanRingkasanKebun() {
-        val blok = PenyimpananKebun.semua(this)
-        binding.txtBlok.text = blok.size.toString()
-        if (blok.isNotEmpty()) {
-            binding.txtLuas.text = getString(R.string.profil_luas_format, formatDesimal(blok.sumOf { it.luasHa }))
+        panggilSupabase {
+            val blok = BlokKebunService.semua(Sesi.idPengguna(this))
+            binding.txtBlok.text = blok.size.toString()
+            if (blok.isNotEmpty()) {
+                binding.txtLuas.text = getString(R.string.profil_luas_format, formatDesimal(blok.sumOf { it.luasHa }))
+            }
         }
     }
 
@@ -126,6 +126,7 @@ class ProfilActivity : BaseActivity() {
             .setMessage(R.string.profil_keluar_pesan)
             .setNegativeButton(R.string.batal, null)
             .setPositiveButton(R.string.profil_keluar) { _, _ ->
+                Sesi.keluar(this)
                 startActivity(
                     Intent(this, LoginActivity::class.java)
                         .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK)

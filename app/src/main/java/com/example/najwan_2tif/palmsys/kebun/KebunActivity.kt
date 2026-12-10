@@ -14,17 +14,21 @@ import androidx.core.view.updatePadding
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.example.najwan_2tif.R
 import com.example.najwan_2tif.databinding.ActivityKebunBinding
+import com.example.najwan_2tif.palmsys.auth.Sesi
+import com.example.najwan_2tif.palmsys.supabase.BlokKebunService
 import com.example.najwan_2tif.palmsys.util.BaseActivity
 import com.example.najwan_2tif.palmsys.util.formatAngka
 import com.example.najwan_2tif.palmsys.util.formatDesimal
+import com.example.najwan_2tif.palmsys.util.panggilSupabase
 
 /**
  * Halaman Kebun: ringkasan kebun (luas, jumlah pokok, jumlah blok) + daftar blok.
+ * Data diambil dari tabel blok_kebun di Supabase (lewat BlokKebunService).
  * Tombol "+" membuka form tambah blok, ketuk blok untuk mengubah atau menghapus.
  */
 class KebunActivity : BaseActivity() {
     private lateinit var binding: ActivityKebunBinding
-    private val adapter = BlokKebunAdapter { blok -> bukaForm(blok.id) }
+    private val adapter = BlokKebunAdapter { blok -> bukaForm(blok) }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -47,13 +51,16 @@ class KebunActivity : BaseActivity() {
         binding.toolbar.setNavigationOnClickListener { finish() }
         binding.daftarBlok.layoutManager = LinearLayoutManager(this)
         binding.daftarBlok.adapter = adapter
-        binding.btnTambah.setOnClickListener { bukaForm(0) }
+        binding.btnTambah.setOnClickListener { bukaForm(null) }
     }
 
     /** Dipanggil setiap kembali dari form, jadi daftar selalu terbaru. */
     override fun onResume() {
         super.onResume()
-        tampilkan(PenyimpananKebun.semua(this))
+        // READ: ambil semua blok milik pengguna dari tabel blok_kebun
+        panggilSupabase(muat = binding.progresMuat) {
+            tampilkan(BlokKebunService.semua(Sesi.idPengguna(this)))
+        }
     }
 
     private fun tampilkan(daftar: List<BlokKebun>) {
@@ -77,7 +84,8 @@ class KebunActivity : BaseActivity() {
             if (totalLuas > 0) (produktif.sumOf { it.luasHa } / totalLuas * 100).toInt() else 0
     }
 
-    private fun bukaForm(idBlok: Long) {
-        startActivity(Intent(this, FormBlokActivity::class.java).putExtra(FormBlokActivity.EXTRA_ID, idBlok))
+    /** blok = null → form tambah, selain itu form ubah. */
+    private fun bukaForm(blok: BlokKebun?) {
+        startActivity(Intent(this, FormBlokActivity::class.java).putExtra(FormBlokActivity.EXTRA_BLOK, blok))
     }
 }

@@ -17,8 +17,13 @@ import com.example.najwan_2tif.palmsys.util.formatRupiahBertanda
  */
 class TransaksiAdapter(
     private val context: Context,
-    private val daftarTransaksi: List<Transaksi>
+    private var daftarTransaksi: List<Transaksi> = emptyList()
 ) : BaseAdapter() {
+
+    fun isi(daftarBaru: List<Transaksi>) {
+        daftarTransaksi = daftarBaru
+        notifyDataSetChanged()
+    }
 
     override fun getCount(): Int = daftarTransaksi.size
 
@@ -43,7 +48,7 @@ class TransaksiAdapter(
         binding.imgIkon.imageTintList = ColorStateList.valueOf(warna)
         binding.imgIkon.backgroundTintList = ColorStateList.valueOf(warnaLatar)
         binding.txtJudul.text = transaksi.judul
-        binding.txtKeterangan.text = transaksi.keterangan
+        binding.txtKeterangan.text = transaksi.keteranganTampil
         binding.txtNominal.text = formatRupiahBertanda(transaksi.nominal)
         binding.txtNominal.setTextColor(warna)
 

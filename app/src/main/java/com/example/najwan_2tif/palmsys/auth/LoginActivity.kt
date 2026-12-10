@@ -16,6 +16,8 @@ import com.example.najwan_2tif.R
 import com.example.najwan_2tif.palmsys.util.BaseActivity
 import com.example.najwan_2tif.databinding.ActivityLoginBinding
 import com.example.najwan_2tif.palmsys.beranda.BerandaActivity
+import com.example.najwan_2tif.palmsys.supabase.UserService
+import com.example.najwan_2tif.palmsys.util.panggilSupabase
 
 class LoginActivity : BaseActivity() {
     private lateinit var binding: ActivityLoginBinding
@@ -93,34 +95,28 @@ class LoginActivity : BaseActivity() {
             if (password.isEmpty()) getString(R.string.login_error_password) else null
         if (akun.isEmpty() || password.isEmpty()) return
 
-        // Akun yang sudah didaftarkan: kata sandinya harus cocok
-        val terdaftar = PenyimpananAkun.cari(this, akun)
-        if (terdaftar != null && terdaftar.hashSandi != PenyimpananAkun.hash(password)) {
-            binding.layoutPassword.error = getString(R.string.login_error_sandi_salah)
-            return
-        }
+        // Cek akun & kata sandi ke tabel users di Supabase
+        panggilSupabase(muat = binding.progresMasuk, tombol = binding.btnMasuk) {
+            val pengguna = UserService.masuk(akun, password)
+            if (pengguna == null) {
+                binding.layoutPassword.error = getString(R.string.login_error_sandi_salah)
+                return@panggilSupabase
+            }
 
-        getSharedPreferences(PREFS, MODE_PRIVATE).edit {
-            if (binding.cbIngat.isChecked) putString(KEY_AKUN, akun) else remove(KEY_AKUN)
-        }
+            getSharedPreferences(PREFS, MODE_PRIVATE).edit {
+                if (binding.cbIngat.isChecked) putString(KEY_AKUN, akun) else remove(KEY_AKUN)
+            }
+            Sesi.simpan(this, pengguna)
 
-        val nama = terdaftar?.nama ?: namaTampilan(akun)
-        tampilkanPesan(getString(R.string.login_success, nama))
-        startActivity(
-            Intent(this, BerandaActivity::class.java)
-                .putExtra(BerandaActivity.EXTRA_USERNAME, nama)
-                .putExtra(BerandaActivity.EXTRA_AKUN, akun)
-        )
-        finish()
+            tampilkanPesan(getString(R.string.login_success, pengguna.nama))
+            startActivity(
+                Intent(this, BerandaActivity::class.java)
+                    .putExtra(BerandaActivity.EXTRA_USERNAME, pengguna.nama)
+                    .putExtra(BerandaActivity.EXTRA_AKUN, pengguna.akun)
+            )
+            finish()
+        }
     }
-
-    /** Email "tarmizi@mail.com" -> "Tarmizi". Nomor HP belum punya nama, jadi pakai "Petani". */
-    private fun namaTampilan(akun: String): String =
-        if (akun.contains('@')) {
-            akun.substringBefore('@').replaceFirstChar { it.uppercase() }
-        } else {
-            NAMA_DEFAULT
-        }
 
     private fun tampilkanPesan(pesan: String) {
         Toast.makeText(this, pesan, Toast.LENGTH_SHORT).show()
@@ -129,6 +125,5 @@ class LoginActivity : BaseActivity() {
     companion object {
         private const val PREFS = "palmsys_login"
         private const val KEY_AKUN = "akun"
-        private const val NAMA_DEFAULT = "Petani"
     }
 }

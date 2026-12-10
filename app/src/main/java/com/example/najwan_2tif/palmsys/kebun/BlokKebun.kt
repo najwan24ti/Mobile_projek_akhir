@@ -3,10 +3,11 @@ package com.example.najwan_2tif.palmsys.kebun
 import androidx.annotation.ColorRes
 import androidx.annotation.StringRes
 import com.example.najwan_2tif.R
+import java.io.Serializable
 import java.util.Calendar
 
 /**
- * Data satu blok kebun sawit.
+ * Data satu blok kebun sawit (satu baris di tabel blok_kebun).
  * Umur tanaman dihitung dari tahun tanam, lalu dipakai untuk menentukan fase tanaman.
  */
 data class BlokKebun(
@@ -16,7 +17,7 @@ data class BlokKebun(
     val jumlahPokok: Int,
     val tahunTanam: Int,
     val catatan: String = ""
-) {
+) : Serializable {
     /** Umur tanaman dalam tahun (0 kalau baru ditanam tahun ini). */
     val umur: Int get() = (Calendar.getInstance().get(Calendar.YEAR) - tahunTanam).coerceAtLeast(0)
 

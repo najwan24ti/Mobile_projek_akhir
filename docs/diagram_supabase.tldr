@@ -1,0 +1,9836 @@
+{
+ "tldrawFileFormatVersion": 1,
+ "schema": {
+  "schemaVersion": 2,
+  "sequences": {
+   "com.tldraw.store": 5,
+   "com.tldraw.asset": 1,
+   "com.tldraw.camera": 1,
+   "com.tldraw.document": 2,
+   "com.tldraw.instance": 26,
+   "com.tldraw.instance_page_state": 5,
+   "com.tldraw.page": 1,
+   "com.tldraw.instance_presence": 6,
+   "com.tldraw.pointer": 1,
+   "com.tldraw.shape": 4,
+   "com.tldraw.user": 1,
+   "com.tldraw.asset.image": 6,
+   "com.tldraw.asset.video": 5,
+   "com.tldraw.asset.bookmark": 2,
+   "com.tldraw.shape.group": 0,
+   "com.tldraw.shape.text": 4,
+   "com.tldraw.shape.bookmark": 4,
+   "com.tldraw.shape.draw": 5,
+   "com.tldraw.shape.geo": 14,
+   "com.tldraw.shape.note": 15,
+   "com.tldraw.shape.line": 5,
+   "com.tldraw.shape.frame": 1,
+   "com.tldraw.shape.arrow": 8,
+   "com.tldraw.shape.highlight": 4,
+   "com.tldraw.shape.embed": 4,
+   "com.tldraw.shape.image": 7,
+   "com.tldraw.shape.video": 6,
+   "com.tldraw.binding.arrow": 1
+  }
+ },
+ "records": [
+  {
+   "x": 160,
+   "y": 490,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f1d",
+   "type": "geo",
+   "parentId": "shape:f1",
+   "props": {
+    "w": 300,
+    "h": 80,
+    "geo": "oval",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "green",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Lanjut ke halaman Login"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a49z1",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:nHfOQbProUaa0z7L1GxC1",
+   "type": "arrow",
+   "fromId": "shape:a_ub",
+   "toId": "shape:users",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 420,
+   "y": 445,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f2e",
+   "type": "geo",
+   "parentId": "shape:f2",
+   "props": {
+    "w": 180,
+    "h": 90,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 14,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "red",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Pesan: \"Akun atau kata sandi salah\""
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a4Qhb",
+   "typeName": "shape"
+  },
+  {
+   "x": 20,
+   "y": 690,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f2_ket",
+   "type": "geo",
+   "parentId": "shape:f2",
+   "props": {
+    "w": 580,
+    "h": 230,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "grey",
+    "labelColor": "black",
+    "fill": "solid",
+    "size": "s",
+    "font": "sans",
+    "align": "start",
+    "verticalAlign": "start",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Penjelasan:"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Untuk login saya kirim akun dan kata sandi ke fungsi masuk() yang saya buat di Supabase lalu pencocokan hash kata sandinya saya lakukan di server jadi hash tidak pernah dikirim balik ke HP. Kalau cocok data pengguna saya simpan sebagai Sesi supaya halaman lain tahu siapa yang sedang login dan kalau belum punya akun pengguna bisa tekan Daftar di frame 3."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a8VL2",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 1160,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:rls",
+   "type": "geo",
+   "props": {
+    "w": 540,
+    "h": 150,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 74,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "grey",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "mono",
+    "align": "start",
+    "verticalAlign": "start",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Keamanan (RLS aktif)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "• anon: INSERT users (tanpa SELECT)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "• anon: CRUD blok_kebun & transaksi"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "• fungsi masuk() SECURITY DEFINER"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "  → login tanpa membuka password_hash"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parentId": "page:page",
+   "index": "a9jHr",
+   "typeName": "shape"
+  },
+  {
+   "x": 420,
+   "y": 445,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f3f",
+   "type": "geo",
+   "parentId": "shape:f3",
+   "props": {
+    "w": 180,
+    "h": 90,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 14,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "red",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Akun sudah terdaftar (error 409)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a66PQ",
+   "typeName": "shape"
+  },
+  {
+   "x": 30,
+   "y": 370,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:lg4",
+   "type": "geo",
+   "parentId": "shape:legenda",
+   "props": {
+    "w": 170,
+    "h": 65,
+    "geo": "hexagon",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "violet",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    }
+   },
+   "index": "a9fgr",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:Y9_5emPhwGtqwdnVWVwPe",
+   "type": "arrow",
+   "fromId": "shape:ar24",
+   "toId": "shape:f5c",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:Y0VfHlwugKqCHQCYSTTXx",
+   "type": "arrow",
+   "fromId": "shape:a_c1",
+   "toId": "shape:tsvc",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:yU7_nL3pC-Qw0YW804xWQ",
+   "type": "arrow",
+   "fromId": "shape:ar3",
+   "toId": "shape:f1c",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:il13Mhke3yaWWSjMCEQFb",
+   "type": "arrow",
+   "fromId": "shape:ar32",
+   "toId": "shape:f6f",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:Rdm7imRTNLMdEbWLhY90g",
+   "type": "arrow",
+   "fromId": "shape:ar33",
+   "toId": "shape:f6e",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:v0qQkzr87eQzJ5uKdV2v3",
+   "type": "arrow",
+   "fromId": "shape:ar5",
+   "toId": "shape:f2a",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 20,
+   "y": 690,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f3_ket",
+   "type": "geo",
+   "parentId": "shape:f3",
+   "props": {
+    "w": 580,
+    "h": 230,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "grey",
+    "labelColor": "black",
+    "fill": "solid",
+    "size": "s",
+    "font": "sans",
+    "align": "start",
+    "verticalAlign": "start",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Penjelasan:"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Ini fitur Register yang saya hubungkan ke tabel users dan sebelum dikirim semua isian saya cek dulu. Kata sandi tidak saya simpan apa adanya tapi saya ubah jadi hash SHA-256 lalu datanya saya kirim ke tabel users. Akun saya buat unik jadi kalau akunnya sudah dipakai database akan menolak dan muncul pesan sedangkan kalau berhasil aplikasi kembali ke Login."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a97z3",
+   "typeName": "shape"
+  },
+  {
+   "x": 100,
+   "y": 575,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f2f",
+   "type": "geo",
+   "parentId": "shape:f2",
+   "props": {
+    "w": 280,
+    "h": 80,
+    "geo": "oval",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "green",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Masuk ke Beranda"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a6BQU",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:sK47kd0xdMrgg3vc0ofKm",
+   "type": "arrow",
+   "fromId": "shape:ar16",
+   "toId": "shape:f4a",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 60,
+   "y": 585,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f3g",
+   "type": "geo",
+   "parentId": "shape:f3",
+   "props": {
+    "w": 360,
+    "h": 80,
+    "geo": "oval",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "green",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Kembali ke Login (akun terisi otomatis)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a7znc",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 800,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:trx",
+   "type": "geo",
+   "props": {
+    "w": 540,
+    "h": 270,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 50,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "green",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "mono",
+    "align": "start",
+    "verticalAlign": "start",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "transaksi           (CRUD 2)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "─────────────────────────"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "id            bigint  PK"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "user_id       bigint  FK → users.id"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "judul         text"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "keterangan    text"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "jenis         pemasukan | pengeluaran"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "nominal       bigint (> 0)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "tanggal       date"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "created_at    timestamptz"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parentId": "page:page",
+   "index": "a8D0M",
+   "typeName": "shape"
+  },
+  {
+   "x": 30,
+   "y": 455,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:lg5",
+   "type": "geo",
+   "parentId": "shape:legenda",
+   "props": {
+    "w": 170,
+    "h": 65,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "red",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    }
+   },
+   "index": "aB4nv",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:tBRllaR-CXV5h2MykAeqZ",
+   "type": "arrow",
+   "fromId": "shape:ar3",
+   "toId": "shape:f1d",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:0IgiT73mBJHj5-aRr8fUv",
+   "type": "arrow",
+   "fromId": "shape:a_bsvc",
+   "toId": "shape:bsvc",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:MffIY168q4QsTepqkSzg9",
+   "type": "arrow",
+   "fromId": "shape:ar38",
+   "toId": "shape:f7e",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:a_usvc",
+   "type": "arrow",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "blue",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 100,
+     "y": 100
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "INSERT / rpc"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "parentId": "page:page",
+   "index": "aAyhm",
+   "typeName": "shape"
+  },
+  {
+   "x": 20,
+   "y": 690,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f4_ket",
+   "type": "geo",
+   "parentId": "shape:f4",
+   "props": {
+    "w": 580,
+    "h": 230,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "grey",
+    "labelColor": "black",
+    "fill": "solid",
+    "size": "s",
+    "font": "sans",
+    "align": "start",
+    "verticalAlign": "start",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Penjelasan:"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Setiap kali Beranda dibuka saya ambil semua transaksi milik pengguna dari tabel transaksi lalu saldonya saya hitung dari total pemasukan dikurangi total pengeluaran dan kartu ringkasan saya buat menghitung bulan yang sedang berjalan. Dari Beranda pengguna bisa memilih menu Kebun atau Transaksi atau Catat Panen atau Profil."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a7Ayf",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:uY8RF2dhvP4zCsYfKSHwY",
+   "type": "arrow",
+   "fromId": "shape:ar42",
+   "toId": "shape:f8d",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:QIEwESsyS_T_a3nYhNZEz",
+   "type": "arrow",
+   "fromId": "shape:ar32",
+   "toId": "shape:f6d",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 30,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:h1",
+   "type": "text",
+   "props": {
+    "color": "green",
+    "size": "m",
+    "w": 8,
+    "font": "sans",
+    "textAlign": "start",
+    "autoSize": true,
+    "scale": 1,
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "TABEL (PostgreSQL di Supabase)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parentId": "page:page",
+   "index": "a3Kqr",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:a_tsvc",
+   "type": "arrow",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "blue",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 100,
+     "y": 100
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "REST"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "parentId": "page:page",
+   "index": "aCoHy",
+   "typeName": "shape"
+  },
+  {
+   "x": 20,
+   "y": 690,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f5_ket",
+   "type": "geo",
+   "parentId": "shape:f5",
+   "props": {
+    "w": 580,
+    "h": 230,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "grey",
+    "labelColor": "black",
+    "fill": "solid",
+    "size": "s",
+    "font": "sans",
+    "align": "start",
+    "verticalAlign": "start",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Penjelasan:"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Ini fitur CRUD pertama saya yang memakai tabel blok_kebun. Halaman Kebun menampilkan daftar blok milik pengguna lalu tombol Tambah membuka form kosong untuk menambah blok dan kalau sebuah blok diketuk form akan terbuka dengan data lama supaya bisa diubah atau dihapus. Nama blok saya buat unik per pengguna dan setelah disimpan atau dihapus daftarnya saya muat ulang dari Supabase."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "aAw1z",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:1OZ_RWNf50le00l_oInMX",
+   "type": "arrow",
+   "fromId": "shape:ar21",
+   "toId": "shape:f5b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": -190,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:fjudul",
+   "type": "text",
+   "props": {
+    "color": "black",
+    "size": "xl",
+    "w": 8,
+    "font": "sans",
+    "textAlign": "start",
+    "autoSize": true,
+    "scale": 1,
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "PalmSys · Flowchart Alur Aplikasi"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parentId": "page:flow",
+   "index": "aAODX",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:iZthqg3NMQTNdOLDh_AGl",
+   "type": "arrow",
+   "fromId": "shape:ar40",
+   "toId": "shape:f8c",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 700,
+   "y": 30,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:h2",
+   "type": "text",
+   "props": {
+    "color": "blue",
+    "size": "m",
+    "w": 8,
+    "font": "sans",
+    "textAlign": "start",
+    "autoSize": true,
+    "scale": 1,
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "SERVICE (Kotlin + OkHttp → REST /rest/v1)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parentId": "page:page",
+   "index": "a4aDb",
+   "typeName": "shape"
+  },
+  {
+   "x": 20,
+   "y": 690,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f6_ket",
+   "type": "geo",
+   "parentId": "shape:f6",
+   "props": {
+    "w": 580,
+    "h": 230,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "grey",
+    "labelColor": "black",
+    "fill": "solid",
+    "size": "s",
+    "font": "sans",
+    "align": "start",
+    "verticalAlign": "start",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Penjelasan:"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Ini fitur CRUD kedua saya yang memakai tabel transaksi. Halaman Semua Transaksi membaca datanya lalu tombol Tambah transaksi membuka form untuk memilih Pemasukan atau Pengeluaran dan mengisi judul serta nominal dan tanggal. Kalau transaksi diketuk form yang sama bisa dipakai untuk mengubah atau menghapus dan nominalnya saya simpan positif lalu jenisnya yang menentukan tanda plus atau minus."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a9o8f",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:UwPCU8cMtOEKyM0GydwID",
+   "type": "arrow",
+   "fromId": "shape:ar38",
+   "toId": "shape:f7d",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:gkMbvYAkjrAorbMSs1qQI",
+   "type": "arrow",
+   "fromId": "shape:ar41",
+   "toId": "shape:f8c",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 700,
+   "y": 1160,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:client",
+   "type": "geo",
+   "props": {
+    "w": 620,
+    "h": 170,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 6,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "violet",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "mono",
+    "align": "start",
+    "verticalAlign": "start",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "SupabaseClient (OkHttp)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "─────────────────────────"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "header: apikey (publishable key)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "get / post / patch / delete"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "URL & key dari BuildConfig"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "(local.properties, tidak di-push)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parentId": "page:page",
+   "index": "aDFII",
+   "typeName": "shape"
+  },
+  {
+   "x": 700,
+   "y": 100,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:usvc",
+   "type": "geo",
+   "props": {
+    "w": 620,
+    "h": 200,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "mono",
+    "align": "start",
+    "verticalAlign": "start",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "UserService"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "─────────────────────────"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "daftar()  → POST /users        (INSERT)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "masuk()   → POST /rpc/masuk    (login)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "hash()    → SHA-256 kata sandi"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parentId": "page:page",
+   "index": "aACpn",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f1",
+   "type": "frame",
+   "props": {
+    "w": 620,
+    "h": 940,
+    "name": "1. Mulai & Onboarding",
+    "color": "black"
+   },
+   "parentId": "page:flow",
+   "index": "a1wV6",
+   "typeName": "shape"
+  },
+  {
+   "x": 1520,
+   "y": 30,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:h3",
+   "type": "text",
+   "props": {
+    "color": "orange",
+    "size": "m",
+    "w": 8,
+    "font": "sans",
+    "textAlign": "start",
+    "autoSize": true,
+    "scale": 1,
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "ACTIVITY (UI Android)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parentId": "page:page",
+   "index": "a5ExE",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:a_ub",
+   "type": "arrow",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "green",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 100,
+     "y": 100
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "1 : N"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "parentId": "page:page",
+   "index": "a7xT3O",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:wETwTR6kyzbrhZZjwXhPY",
+   "type": "arrow",
+   "fromId": "shape:ar1",
+   "toId": "shape:f1b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:a_c1",
+   "type": "arrow",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "dashed",
+    "size": "s",
+    "fill": "none",
+    "color": "violet",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 100,
+     "y": 100
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "dipakai"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "parentId": "page:page",
+   "index": "aDfinV",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:w8EHEP6Rxi6hGBkc33Hre",
+   "type": "arrow",
+   "fromId": "shape:ar2",
+   "toId": "shape:f1c",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 700,
+   "y": 800,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:tsvc",
+   "type": "geo",
+   "props": {
+    "w": 620,
+    "h": 220,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 52,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "mono",
+    "align": "start",
+    "verticalAlign": "start",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "TransaksiService"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "─────────────────────────"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "semua()   → GET    /transaksi    (READ)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "tambah()  → POST   /transaksi    (CREATE)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "ubah()    → PATCH  /transaksi    (UPDATE)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "hapus()   → DELETE /transaksi    (DELETE)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parentId": "page:page",
+   "index": "aC3bz",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:SAN554sKvvk2Nv-Z5Hv-L",
+   "type": "arrow",
+   "fromId": "shape:ar21",
+   "toId": "shape:f5c",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:ZozSqRbUi2Mgb-9UDIoLH",
+   "type": "arrow",
+   "fromId": "shape:a_usvc",
+   "toId": "shape:usvc",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar50",
+   "type": "arrow",
+   "parentId": "page:flow",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "m",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Catat Panen"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a7yYbp",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:pqHgYSH35EpdwZePEtGiB",
+   "type": "arrow",
+   "fromId": "shape:a_trxui",
+   "toId": "shape:tsvc",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 700,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f2",
+   "type": "frame",
+   "props": {
+    "w": 620,
+    "h": 940,
+    "name": "2. Login",
+    "color": "black"
+   },
+   "parentId": "page:flow",
+   "index": "a27xj",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:O2RKUhJsVS6pzloAsUjPU",
+   "type": "arrow",
+   "fromId": "shape:ar53",
+   "toId": "shape:f7",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 20,
+   "y": 690,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f7_ket",
+   "type": "geo",
+   "parentId": "shape:f7",
+   "props": {
+    "w": 580,
+    "h": 230,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "grey",
+    "labelColor": "black",
+    "fill": "solid",
+    "size": "s",
+    "font": "sans",
+    "align": "start",
+    "verticalAlign": "start",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Penjelasan:"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Di Catat Panen saya menghubungkan kedua fitur CRUD karena pilihan bloknya saya ambil dari tabel blok_kebun dan hasil penjualan TBS langsung saya simpan sebagai pemasukan di tabel transaksi. Berat bersih saya hitung dari berat bruto dikurangi potongan sortasi lalu totalnya adalah berat bersih dikali harga per kg."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a7Us9",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:yY_gHntMtkyzsNxY_MJ70",
+   "type": "arrow",
+   "fromId": "shape:ar44",
+   "toId": "shape:f1",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:rOyokpukOxqmm1qbJg5f0",
+   "type": "arrow",
+   "fromId": "shape:ar50",
+   "toId": "shape:f4",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:lKRfmb3Tgjwz_7mBJ1WjQ",
+   "type": "arrow",
+   "fromId": "shape:ar44",
+   "toId": "shape:f2",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:q1JbXIkrONPSpNv1EccuV",
+   "type": "arrow",
+   "fromId": "shape:ar46",
+   "toId": "shape:f2",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar40",
+   "type": "arrow",
+   "parentId": "shape:f8",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a3yCzl",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:ZGJTLJrlKB81J7MirqSjY",
+   "type": "arrow",
+   "fromId": "shape:ar26",
+   "toId": "shape:f5d",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar51",
+   "type": "arrow",
+   "parentId": "page:flow",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "m",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Profil"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a9WAA",
+   "typeName": "shape"
+  },
+  {
+   "x": 700,
+   "y": 1300,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f3",
+   "type": "frame",
+   "props": {
+    "w": 620,
+    "h": 940,
+    "name": "3. Register (Daftar akun)",
+    "color": "black"
+   },
+   "parentId": "page:flow",
+   "index": "a3Ueg",
+   "typeName": "shape"
+  },
+  {
+   "x": 20,
+   "y": 690,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f8_ket",
+   "type": "geo",
+   "parentId": "shape:f8",
+   "props": {
+    "w": 580,
+    "h": 230,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "grey",
+    "labelColor": "black",
+    "fill": "solid",
+    "size": "s",
+    "font": "sans",
+    "align": "start",
+    "verticalAlign": "start",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Penjelasan:"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Di halaman Profil nama dan akun serta lokasi saya ambil dari Sesi sedangkan jumlah dan total luas blok saya hitung langsung dari tabel blok_kebun. Tombol Keluar menghapus Sesi yang tersimpan di HP jadi aplikasi kembali ke halaman Login dan data pengguna sebelumnya tidak terlihat lagi."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a8q6X",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:6JTH0Ee7DLyhRHmA3wAhV",
+   "type": "arrow",
+   "fromId": "shape:ar28",
+   "toId": "shape:f6c",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:nXFhbphHHAKAMgjTxrrWg",
+   "type": "arrow",
+   "fromId": "shape:a_tsvc",
+   "toId": "shape:trx",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:T4b7UQol1Tf5aC_g6wLU0",
+   "type": "arrow",
+   "fromId": "shape:ar14",
+   "toId": "shape:f3e",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:qgAGV-RYUAifg5pu4-mig",
+   "type": "arrow",
+   "fromId": "shape:ar45",
+   "toId": "shape:f2",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar30",
+   "type": "arrow",
+   "parentId": "shape:f6",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "hapus"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a5zeoh",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar41",
+   "type": "arrow",
+   "parentId": "shape:f8",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a4zcLE",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar52",
+   "type": "arrow",
+   "parentId": "page:flow",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "dashed",
+    "size": "m",
+    "fill": "none",
+    "color": "violet",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "pilihan blok"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a7wxo6",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar1",
+   "type": "arrow",
+   "parentId": "shape:f1",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a2wxs8",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": -105,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:sub",
+   "type": "text",
+   "props": {
+    "color": "grey",
+    "size": "m",
+    "w": 8,
+    "font": "sans",
+    "textAlign": "start",
+    "autoSize": true,
+    "scale": 1,
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Ahmad Najwan Danendra · 2455301212 · 2TIG · Project Supabase \"palmsys\""
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parentId": "page:page",
+   "index": "a27Qj",
+   "typeName": "shape"
+  },
+  {
+   "x": 1400,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f4",
+   "type": "frame",
+   "props": {
+    "w": 620,
+    "h": 940,
+    "name": "4. Beranda",
+    "color": "black"
+   },
+   "parentId": "page:flow",
+   "index": "a4CaM",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:78H7AUfHp5E9h5o3U4tMD",
+   "type": "arrow",
+   "fromId": "shape:ar5",
+   "toId": "shape:f2b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:DcuxFX6ss8ywydc27uPz3",
+   "type": "arrow",
+   "fromId": "shape:ar19",
+   "toId": "shape:f4d",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:GM62wGvpjtQuqCRwnRS98",
+   "type": "arrow",
+   "fromId": "shape:ar6",
+   "toId": "shape:f2b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 1520,
+   "y": 440,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:kebun",
+   "type": "geo",
+   "props": {
+    "w": 440,
+    "h": 130,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "orange",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "start",
+    "verticalAlign": "start",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "KebunActivity  (daftar blok)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "FormBlokActivity  (tambah/ubah/hapus)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "ProfilActivity  (jumlah & luas blok)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parentId": "page:page",
+   "index": "aGzB9",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar20",
+   "type": "arrow",
+   "parentId": "shape:f5",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a2zwH8",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar31",
+   "type": "arrow",
+   "parentId": "shape:f6",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a6cFy",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar42",
+   "type": "arrow",
+   "parentId": "shape:f8",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Ya"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a5z6SQ",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar53",
+   "type": "arrow",
+   "parentId": "page:flow",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "dashed",
+    "size": "m",
+    "fill": "none",
+    "color": "violet",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "jadi transaksi pemasukan"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a7vzYht",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar2",
+   "type": "arrow",
+   "parentId": "shape:f1",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Ya"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a3ou2V",
+   "typeName": "shape"
+  },
+  {
+   "x": 2100,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f5",
+   "type": "frame",
+   "props": {
+    "w": 620,
+    "h": 940,
+    "name": "5. CRUD Kebun  (tabel blok_kebun)",
+    "color": "black"
+   },
+   "parentId": "page:flow",
+   "index": "a5jUP",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:q-nj8Ihb6N-IACib6Tx_4",
+   "type": "arrow",
+   "fromId": "shape:ar28",
+   "toId": "shape:f6b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:yIa0cQ149GG8OgJsahtcD",
+   "type": "arrow",
+   "fromId": "shape:ar51",
+   "toId": "shape:f8",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:0yMEfUb-xtCepOapIwIoy",
+   "type": "arrow",
+   "fromId": "shape:ar42",
+   "toId": "shape:f8e",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar10",
+   "type": "arrow",
+   "parentId": "shape:f3",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a2xfBG",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar21",
+   "type": "arrow",
+   "parentId": "shape:f5",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "tambah"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a3l7kV",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar32",
+   "type": "arrow",
+   "parentId": "shape:f6",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a6LACl",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar43",
+   "type": "arrow",
+   "parentId": "shape:f8",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a753E",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar3",
+   "type": "arrow",
+   "parentId": "shape:f1",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a5uQr",
+   "typeName": "shape"
+  },
+  {
+   "x": 2800,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f6",
+   "type": "frame",
+   "props": {
+    "w": 620,
+    "h": 940,
+    "name": "6. CRUD Transaksi  (tabel transaksi)",
+    "color": "black"
+   },
+   "parentId": "page:flow",
+   "index": "a6Uky",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:RBHo-SaqGQVh8WnAzqZ5l",
+   "type": "arrow",
+   "fromId": "shape:ar9",
+   "toId": "shape:f2f",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:QVHAO2C-L2PCeFjfzjRqO",
+   "type": "arrow",
+   "fromId": "shape:ar4",
+   "toId": "shape:f1b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar11",
+   "type": "arrow",
+   "parentId": "shape:f3",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Tidak"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a3kyT",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar22",
+   "type": "arrow",
+   "parentId": "shape:f5",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "ubah"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a4s2cV",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar33",
+   "type": "arrow",
+   "parentId": "shape:f6",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a6EdwZ",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:a_kebun",
+   "type": "arrow",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "orange",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 100,
+     "y": 100
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "CRUD"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "parentId": "page:page",
+   "index": "aGzqSFV",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar44",
+   "type": "arrow",
+   "parentId": "page:flow",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "m",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "ke Login"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a2fMzl",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar4",
+   "type": "arrow",
+   "parentId": "shape:f1",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": -140,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Tidak"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a63cX",
+   "typeName": "shape"
+  },
+  {
+   "x": 2100,
+   "y": 1300,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f7",
+   "type": "frame",
+   "props": {
+    "w": 620,
+    "h": 940,
+    "name": "7. Catat Panen",
+    "color": "black"
+   },
+   "parentId": "page:flow",
+   "index": "a7vqX",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:LSOAUubUQE36OKkBR3o07",
+   "type": "arrow",
+   "fromId": "shape:ar13",
+   "toId": "shape:f3d",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:V7iMRDiFfDHq44RwRVddd",
+   "type": "arrow",
+   "fromId": "shape:ar13",
+   "toId": "shape:f3e",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:ThZQijbIrlGWwtYeDAAs5",
+   "type": "arrow",
+   "fromId": "shape:ar37",
+   "toId": "shape:f7d",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:YCWeVJhrTN1h9pYcWSKNg",
+   "type": "arrow",
+   "fromId": "shape:a_trxui",
+   "toId": "shape:trxui",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar12",
+   "type": "arrow",
+   "parentId": "shape:f3",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Ya"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a4el5",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar23",
+   "type": "arrow",
+   "parentId": "shape:f5",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "hapus"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a5uUZG",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar34",
+   "type": "arrow",
+   "parentId": "shape:f6",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a8BRX",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar45",
+   "type": "arrow",
+   "parentId": "page:flow",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "m",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 386.1380372659265,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Belum punya akun? → Daftar"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a3vnIV",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar5",
+   "type": "arrow",
+   "parentId": "shape:f2",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a2wmL",
+   "typeName": "shape"
+  },
+  {
+   "x": 1400,
+   "y": 1300,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f8",
+   "type": "frame",
+   "props": {
+    "w": 620,
+    "h": 940,
+    "name": "8. Profil & Keluar",
+    "color": "black"
+   },
+   "parentId": "page:flow",
+   "index": "a88E6",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar13",
+   "type": "arrow",
+   "parentId": "shape:f3",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a5Y9zV",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar24",
+   "type": "arrow",
+   "parentId": "shape:f5",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "dashed",
+    "size": "s",
+    "fill": "none",
+    "color": "red",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a6yYKV",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar35",
+   "type": "arrow",
+   "parentId": "shape:f7",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a2v2EV",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:oh1LsKpLBEAjTqVnwfHHY",
+   "type": "arrow",
+   "fromId": "shape:ar25",
+   "toId": "shape:f5e",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:SQTw6REnz__WRNit0TdAL",
+   "type": "arrow",
+   "fromId": "shape:ar29",
+   "toId": "shape:f6b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar46",
+   "type": "arrow",
+   "parentId": "page:flow",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "m",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 207.01792553408336,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Berhasil → kembali Login"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a3fnFG",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar6",
+   "type": "arrow",
+   "parentId": "shape:f2",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a3vj3V",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:m6hhow64pkw-7PBTcNS15",
+   "type": "arrow",
+   "fromId": "shape:ar17",
+   "toId": "shape:f4b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:ewEd7NrsfB6slv50uUTvJ",
+   "type": "arrow",
+   "fromId": "shape:ar31",
+   "toId": "shape:f6c",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:pzjlcKvnDMcih0WX1DFoB",
+   "type": "arrow",
+   "fromId": "shape:ar34",
+   "toId": "shape:f6f",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:-xvOjr4J8I_BZa2CjIuOi",
+   "type": "arrow",
+   "fromId": "shape:ar49",
+   "toId": "shape:f6",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:KX6zz6Z-WQo7htOEkg4yg",
+   "type": "arrow",
+   "fromId": "shape:ar18",
+   "toId": "shape:f4c",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar14",
+   "type": "arrow",
+   "parentId": "shape:f3",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Tidak"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a6rq3",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar25",
+   "type": "arrow",
+   "parentId": "shape:f5",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a8cJb",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar36",
+   "type": "arrow",
+   "parentId": "shape:f7",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a3pFOV",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:Zhi2u_oPEW_tyo8T8qtNP",
+   "type": "arrow",
+   "fromId": "shape:a_c1",
+   "toId": "shape:client",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar47",
+   "type": "arrow",
+   "parentId": "page:flow",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "m",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Login berhasil"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a4sS7",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar7",
+   "type": "arrow",
+   "parentId": "shape:f2",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Ya"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a5nUwG",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:JhiWb4BDnTqji54ZHcjfJ",
+   "type": "arrow",
+   "fromId": "shape:ar11",
+   "toId": "shape:f3c",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:mvj0mXeQnuhhYN7oWm68T",
+   "type": "arrow",
+   "fromId": "shape:ar35",
+   "toId": "shape:f7b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:wESxxYhPLSzTrBUv2RmT7",
+   "type": "arrow",
+   "fromId": "shape:ar18",
+   "toId": "shape:f4d",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:H1zEEoalb42YCHlqsUwPJ",
+   "type": "arrow",
+   "fromId": "shape:ar14",
+   "toId": "shape:f3f",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar15",
+   "type": "arrow",
+   "parentId": "shape:f3",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Ya"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a8el2",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar26",
+   "type": "arrow",
+   "parentId": "shape:f5",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a9no2",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar37",
+   "type": "arrow",
+   "parentId": "shape:f7",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a4wz3l",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar48",
+   "type": "arrow",
+   "parentId": "page:flow",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "m",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "menu Kebun"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a5uYPl",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:me9fQ_LUDRDH4i1A9Q9zo",
+   "type": "arrow",
+   "fromId": "shape:ar23",
+   "toId": "shape:f5b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar8",
+   "type": "arrow",
+   "parentId": "shape:f2",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Tidak"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a4ws7V",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:ONMgrM9Yl6hVNHaJzrdNu",
+   "type": "arrow",
+   "fromId": "shape:ar15",
+   "toId": "shape:f3e",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 100,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:users",
+   "type": "geo",
+   "props": {
+    "w": 540,
+    "h": 250,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "green",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "mono",
+    "align": "start",
+    "verticalAlign": "start",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "users"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "─────────────────────────"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "id            bigint  PK"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "nama          text"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "akun          text  UNIQUE (lower)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "lokasi        text"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "luas_kebun    numeric(8,2)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "password_hash text  (SHA-256)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "created_at    timestamptz"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parentId": "page:page",
+   "index": "a6wTv",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar16",
+   "type": "arrow",
+   "parentId": "shape:f4",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a2slzG",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar27",
+   "type": "arrow",
+   "parentId": "shape:f6",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a2won8",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar38",
+   "type": "arrow",
+   "parentId": "shape:f7",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a621f",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar49",
+   "type": "arrow",
+   "parentId": "page:flow",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "m",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": -650,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "menu Transaksi"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a6nUXl",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar9",
+   "type": "arrow",
+   "parentId": "shape:f2",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a7V7r",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:13lesEbEMJw2q6F5jyrQn",
+   "type": "arrow",
+   "fromId": "shape:ar47",
+   "toId": "shape:f2",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 230,
+   "y": 45,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:lgt0",
+   "type": "text",
+   "parentId": "shape:legenda",
+   "props": {
+    "color": "black",
+    "size": "m",
+    "w": 8,
+    "font": "sans",
+    "textAlign": "start",
+    "autoSize": true,
+    "scale": 1,
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Mulai / selesai"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a2WHX",
+   "typeName": "shape"
+  },
+  {
+   "x": 1520,
+   "y": 210,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:login",
+   "type": "geo",
+   "props": {
+    "w": 440,
+    "h": 80,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "orange",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "start",
+    "verticalAlign": "start",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "LoginActivity  → Masuk + Sesi"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parentId": "page:page",
+   "index": "aF9hA",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar17",
+   "type": "arrow",
+   "parentId": "shape:f4",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a3oNvV",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar28",
+   "type": "arrow",
+   "parentId": "shape:f6",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "tambah"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a3xgN",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar39",
+   "type": "arrow",
+   "parentId": "shape:f8",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a2sznG",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:eXY5ESFhMvK6E0lDGioft",
+   "type": "arrow",
+   "fromId": "shape:ar33",
+   "toId": "shape:f6f",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:xikpS60oiALpBJ91L9l72",
+   "type": "arrow",
+   "fromId": "shape:ar4",
+   "toId": "shape:f1d",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 230,
+   "y": 130,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:lgt1",
+   "type": "text",
+   "parentId": "shape:legenda",
+   "props": {
+    "color": "black",
+    "size": "m",
+    "w": 8,
+    "font": "sans",
+    "textAlign": "start",
+    "autoSize": true,
+    "scale": 1,
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Proses di aplikasi"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a4TBz",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:5qLfiBuAx9yKTIO_c1Zkx",
+   "type": "arrow",
+   "fromId": "shape:ar8",
+   "toId": "shape:f2e",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:pXXoLhY5RpirbGE_pmxNV",
+   "type": "arrow",
+   "fromId": "shape:ar22",
+   "toId": "shape:f5b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar18",
+   "type": "arrow",
+   "parentId": "shape:f4",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a4zTRV",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar29",
+   "type": "arrow",
+   "parentId": "shape:f6",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "ubah"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a4ozKG",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:-ppGJs5pkiXlFPMhj9R2J",
+   "type": "arrow",
+   "fromId": "shape:a_ut",
+   "toId": "shape:users",
+   "props": {
+    "isPrecise": true,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.02,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:-46SWDpLYAPsiFP1wAW7F",
+   "type": "arrow",
+   "fromId": "shape:ar34",
+   "toId": "shape:f6g",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:jHw93u_9q_vucyfOKd43f",
+   "type": "arrow",
+   "fromId": "shape:ar29",
+   "toId": "shape:f6d",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:8j-mMYIR6SboOPX_Ndx-j",
+   "type": "arrow",
+   "fromId": "shape:ar6",
+   "toId": "shape:f2c",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 230,
+   "y": 215,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:lgt2",
+   "type": "text",
+   "parentId": "shape:legenda",
+   "props": {
+    "color": "black",
+    "size": "m",
+    "w": 8,
+    "font": "sans",
+    "textAlign": "start",
+    "autoSize": true,
+    "scale": 1,
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Keputusan (Ya / Tidak)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a6MU7",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:4hO_4tCKVPkXLzVsMNiEb",
+   "type": "arrow",
+   "fromId": "shape:ar27",
+   "toId": "shape:f6a",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:DNHk5-p1dFlPkPrh3XeB0",
+   "type": "arrow",
+   "fromId": "shape:ar43",
+   "toId": "shape:f8f",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:ar19",
+   "type": "arrow",
+   "parentId": "shape:f4",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "black",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 1,
+     "y": 1
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "index": "a6LjU",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:tjH_iwU6d551zTULNaN39",
+   "type": "arrow",
+   "fromId": "shape:ar45",
+   "toId": "shape:f3",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:ejNEDuipG-SqNYNHUb04U",
+   "type": "arrow",
+   "fromId": "shape:ar46",
+   "toId": "shape:f3",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:a_login",
+   "type": "arrow",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "orange",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 100,
+     "y": 100
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "masuk()"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "parentId": "page:page",
+   "index": "aFqr1",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:Q3sFZ2H16xTqGdVMX6Epz",
+   "type": "arrow",
+   "fromId": "shape:ar30",
+   "toId": "shape:f6e",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:a_daftar",
+   "type": "arrow",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "orange",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 100,
+     "y": 100
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "daftar()"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "parentId": "page:page",
+   "index": "aEve7G",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:-VptVCQp08i-TECr8_Lmu",
+   "type": "arrow",
+   "fromId": "shape:ar52",
+   "toId": "shape:f7",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:aQ9Z6-HKVz9UhWImjtbF4",
+   "type": "arrow",
+   "fromId": "shape:ar35",
+   "toId": "shape:f7a",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 230,
+   "y": 300,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:lgt3",
+   "type": "text",
+   "parentId": "shape:legenda",
+   "props": {
+    "color": "black",
+    "size": "m",
+    "w": 8,
+    "font": "sans",
+    "textAlign": "start",
+    "autoSize": true,
+    "scale": 1,
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Input dari pengguna"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a8HWr",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:Tm6QD-D4DknlgFlj1RRG-",
+   "type": "arrow",
+   "fromId": "shape:a_ub",
+   "toId": "shape:blok",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:v3vQitepSkPGswz1wWGjc",
+   "type": "arrow",
+   "fromId": "shape:ar36",
+   "toId": "shape:f7c",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:hPB8RBk9nT_TkaDWqK1HY",
+   "type": "arrow",
+   "fromId": "shape:ar17",
+   "toId": "shape:f4c",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:kij7nVEO-dGQW5RGAPNPK",
+   "type": "arrow",
+   "fromId": "shape:ar24",
+   "toId": "shape:f5f",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:FLXTpIyff6svOyEYkbD_T",
+   "type": "arrow",
+   "fromId": "shape:a_daftar",
+   "toId": "shape:daftar",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 230,
+   "y": 385,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:lgt4",
+   "type": "text",
+   "parentId": "shape:legenda",
+   "props": {
+    "color": "black",
+    "size": "m",
+    "w": 8,
+    "font": "sans",
+    "textAlign": "start",
+    "autoSize": true,
+    "scale": 1,
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Akses database Supabase"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "aAFVr",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:PzbDss9mM41VYzoTJ9xeW",
+   "type": "arrow",
+   "fromId": "shape:ar7",
+   "toId": "shape:f2c",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:We2UZ88-LM7EjVYyO_IZI",
+   "type": "arrow",
+   "fromId": "shape:a_tsvc",
+   "toId": "shape:tsvc",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:akYBbgjvN8ziztyT7Co1I",
+   "type": "arrow",
+   "fromId": "shape:ar31",
+   "toId": "shape:f6f",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:pdcJZ0founDnpoFg1emk8",
+   "type": "arrow",
+   "fromId": "shape:ar9",
+   "toId": "shape:f2d",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 1520,
+   "y": 800,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:trxui",
+   "type": "geo",
+   "props": {
+    "w": 440,
+    "h": 170,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 6,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "orange",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "start",
+    "verticalAlign": "start",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "TransaksiActivity  (semua transaksi)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "FormTransaksiActivity  (tambah/ubah/hapus)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "BerandaActivity  (saldo & ringkasan)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "CatatPenjualanActivity  (simpan penjualan)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parentId": "page:page",
+   "index": "aHpM6",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:fwb3V8ert1iL7EgjNSGNX",
+   "type": "arrow",
+   "fromId": "shape:ar7",
+   "toId": "shape:f2d",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 230,
+   "y": 470,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:lgt5",
+   "type": "text",
+   "parentId": "shape:legenda",
+   "props": {
+    "color": "black",
+    "size": "m",
+    "w": 8,
+    "font": "sans",
+    "textAlign": "start",
+    "autoSize": true,
+    "scale": 1,
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Pesan error / ditolak"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "aCQYX",
+   "typeName": "shape"
+  },
+  {
+   "x": 1520,
+   "y": 100,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:daftar",
+   "type": "geo",
+   "props": {
+    "w": 440,
+    "h": 80,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "orange",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "start",
+    "verticalAlign": "start",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "DaftarActivity  → Register"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parentId": "page:page",
+   "index": "aEqHn",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:a_bsvc",
+   "type": "arrow",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "blue",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 100,
+     "y": 100
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "REST"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "parentId": "page:page",
+   "index": "aBmlzG",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:TrvvPh2N9KoP1ac-dkPaa",
+   "type": "arrow",
+   "fromId": "shape:ar26",
+   "toId": "shape:f5g",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:j5YgPpUAarYS-nXtQ8lQc",
+   "type": "arrow",
+   "fromId": "shape:ar43",
+   "toId": "shape:f8e",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:uzwDvNEms-iOWCOEhUJbC",
+   "type": "arrow",
+   "fromId": "shape:ar49",
+   "toId": "shape:f4",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:iLM5C5LYcAeO4rsXc1WYP",
+   "type": "arrow",
+   "fromId": "shape:ar36",
+   "toId": "shape:f7b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:zOGYCBKpuUZMTGo5XUPhW",
+   "type": "arrow",
+   "fromId": "shape:a_ut",
+   "toId": "shape:trx",
+   "props": {
+    "isPrecise": true,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.02,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 160,
+   "y": 30,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f8a",
+   "type": "geo",
+   "parentId": "shape:f8",
+   "props": {
+    "w": 300,
+    "h": 70,
+    "geo": "oval",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "green",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Buka Profil"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a1pLU",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:54Uj9h6LIc9dnKyDVWqVW",
+   "type": "arrow",
+   "fromId": "shape:ar48",
+   "toId": "shape:f4",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:a_ut",
+   "type": "arrow",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "draw",
+    "size": "s",
+    "fill": "none",
+    "color": "green",
+    "labelColor": "black",
+    "bend": 160,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 100,
+     "y": 100
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "1 : N"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "parentId": "page:page",
+   "index": "a8ncBV",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:K3HQAF4B7u-xs1NGHvnsB",
+   "type": "arrow",
+   "fromId": "shape:ar20",
+   "toId": "shape:f5b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:a_trxui",
+   "type": "arrow",
+   "props": {
+    "kind": "arc",
+    "elbowMidPoint": 0.5,
+    "dash": "solid",
+    "size": "s",
+    "fill": "none",
+    "color": "orange",
+    "labelColor": "black",
+    "bend": 0,
+    "start": {
+     "x": 0,
+     "y": 0
+    },
+    "end": {
+     "x": 100,
+     "y": 100
+    },
+    "arrowheadStart": "none",
+    "arrowheadEnd": "arrow",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "CRUD"
+        }
+       ]
+      }
+     ]
+    },
+    "labelPosition": 0.5,
+    "font": "draw",
+    "scale": 1
+   },
+   "parentId": "page:page",
+   "index": "aIugE",
+   "typeName": "shape"
+  },
+  {
+   "x": 110,
+   "y": 30,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f7a",
+   "type": "geo",
+   "parentId": "shape:f7",
+   "props": {
+    "w": 400,
+    "h": 90,
+    "geo": "hexagon",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "violet",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Pilihan blok diambil dari tabel blok_kebun"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a1GvU",
+   "typeName": "shape"
+  },
+  {
+   "x": 110,
+   "y": 130,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f8b",
+   "type": "geo",
+   "parentId": "shape:f8",
+   "props": {
+    "w": 400,
+    "h": 80,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Nama, akun & lokasi dibaca dari Sesi"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a25wv",
+   "typeName": "shape"
+  },
+  {
+   "x": 700,
+   "y": 440,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:bsvc",
+   "type": "geo",
+   "props": {
+    "w": 620,
+    "h": 220,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 52,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "mono",
+    "align": "start",
+    "verticalAlign": "start",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "BlokKebunService"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "─────────────────────────"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "semua()   → GET    /blok_kebun   (READ)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "tambah()  → POST   /blok_kebun   (CREATE)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "ubah()    → PATCH  /blok_kebun   (UPDATE)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "hapus()   → DELETE /blok_kebun   (DELETE)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parentId": "page:page",
+   "index": "aBVg2",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": -170,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:judul",
+   "type": "text",
+   "props": {
+    "color": "black",
+    "size": "xl",
+    "w": 8,
+    "font": "sans",
+    "textAlign": "start",
+    "autoSize": true,
+    "scale": 1,
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "PalmSys · Database Supabase & Service"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parentId": "page:page",
+   "index": "a1k26",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:WpI2tB8e-V_ZDz2oDBGTl",
+   "type": "arrow",
+   "fromId": "shape:ar52",
+   "toId": "shape:f5",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:xV4Z7Gd-S1Gf5D1ZM2TTd",
+   "type": "arrow",
+   "fromId": "shape:ar11",
+   "toId": "shape:f3b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 110,
+   "y": 30,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f6a",
+   "type": "geo",
+   "parentId": "shape:f6",
+   "props": {
+    "w": 400,
+    "h": 90,
+    "geo": "hexagon",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "violet",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "READ: Semua Transaksi"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "(GET /transaksi)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a1KrQ",
+   "typeName": "shape"
+  },
+  {
+   "x": 80,
+   "y": 150,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f7b",
+   "type": "geo",
+   "parentId": "shape:f7",
+   "props": {
+    "w": 460,
+    "h": 100,
+    "geo": "rhombus",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "light-blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Input: blok, berat bruto, sortasi, harga, pembeli (bisa scan nota)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a2gcz",
+   "typeName": "shape"
+  },
+  {
+   "x": 110,
+   "y": 240,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f8c",
+   "type": "geo",
+   "parentId": "shape:f8",
+   "props": {
+    "w": 400,
+    "h": 90,
+    "geo": "hexagon",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "violet",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Jumlah & luas blok (GET /blok_kebun)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a3a1f",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:jKEm12WWy4-ZxoY9nvGZq",
+   "type": "arrow",
+   "fromId": "shape:ar12",
+   "toId": "shape:f3b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:Jx6qsx63P75KbqCzTLNQ7",
+   "type": "arrow",
+   "fromId": "shape:ar1",
+   "toId": "shape:f1a",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:nZV3b1UVu9ArK-gFggB8S",
+   "type": "arrow",
+   "fromId": "shape:a_daftar",
+   "toId": "shape:usvc",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:dPz6yksdf4_FWjIIe0tKC",
+   "type": "arrow",
+   "fromId": "shape:ar12",
+   "toId": "shape:f3d",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:eSe5ih6Juc3yqXkCVgHyt",
+   "type": "arrow",
+   "fromId": "shape:ar19",
+   "toId": "shape:f4e",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 110,
+   "y": 30,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f5a",
+   "type": "geo",
+   "parentId": "shape:f5",
+   "props": {
+    "w": 400,
+    "h": 90,
+    "geo": "hexagon",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "violet",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "READ: tampilkan daftar blok"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "(GET /blok_kebun)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a1Ter",
+   "typeName": "shape"
+  },
+  {
+   "x": 185,
+   "y": 150,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f6b",
+   "type": "geo",
+   "parentId": "shape:f6",
+   "props": {
+    "w": 250,
+    "h": 120,
+    "geo": "diamond",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "yellow",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Aksi?"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a2nd6",
+   "typeName": "shape"
+  },
+  {
+   "x": 110,
+   "y": 280,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f7c",
+   "type": "geo",
+   "parentId": "shape:f7",
+   "props": {
+    "w": 400,
+    "h": 90,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Hitung: berat bersih × harga = total"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a3bBb",
+   "typeName": "shape"
+  },
+  {
+   "x": 185,
+   "y": 360,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f8d",
+   "type": "geo",
+   "parentId": "shape:f8",
+   "props": {
+    "w": 250,
+    "h": 120,
+    "geo": "diamond",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "yellow",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Tekan Keluar?"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a4yLv",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:CwyOgRv5_9-Uo1JqzGb_7",
+   "type": "arrow",
+   "fromId": "shape:a_kebun",
+   "toId": "shape:kebun",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "page:flow",
+   "name": "2. Flowchart Aplikasi",
+   "index": "a2Wbr",
+   "typeName": "page"
+  },
+  {
+   "meta": {},
+   "id": "binding:4cOcku2ez5vKEcuWx8DZt",
+   "type": "arrow",
+   "fromId": "shape:ar20",
+   "toId": "shape:f5a",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:pMYwctsBuS-Q1bvr9yyNm",
+   "type": "arrow",
+   "fromId": "shape:ar53",
+   "toId": "shape:f6",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:6aBXpJcPi22kp0UErmYDn",
+   "type": "arrow",
+   "fromId": "shape:ar37",
+   "toId": "shape:f7c",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "page:page",
+   "name": "1. Database & Service",
+   "index": "a1",
+   "typeName": "page"
+  },
+  {
+   "gridSize": 10,
+   "name": "",
+   "meta": {},
+   "id": "document:document",
+   "typeName": "document"
+  },
+  {
+   "x": 160,
+   "y": 30,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f4a",
+   "type": "geo",
+   "parentId": "shape:f4",
+   "props": {
+    "w": 300,
+    "h": 70,
+    "geo": "oval",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "green",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Beranda dibuka"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a1YUa",
+   "typeName": "shape"
+  },
+  {
+   "x": 185,
+   "y": 150,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f5b",
+   "type": "geo",
+   "parentId": "shape:f5",
+   "props": {
+    "w": 250,
+    "h": 120,
+    "geo": "diamond",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "yellow",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Aksi?"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a2q5I",
+   "typeName": "shape"
+  },
+  {
+   "x": 15,
+   "y": 310,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f6c",
+   "type": "geo",
+   "parentId": "shape:f6",
+   "props": {
+    "w": 190,
+    "h": 130,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Tambah: pilih Pemasukan / Pengeluaran"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "→ POST"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a3Ds2",
+   "typeName": "shape"
+  },
+  {
+   "x": 110,
+   "y": 400,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f7d",
+   "type": "geo",
+   "parentId": "shape:f7",
+   "props": {
+    "w": 400,
+    "h": 100,
+    "geo": "hexagon",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "violet",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Simpan sebagai PEMASUKAN"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "(POST /transaksi)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a4Tgn",
+   "typeName": "shape"
+  },
+  {
+   "x": 110,
+   "y": 510,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f8e",
+   "type": "geo",
+   "parentId": "shape:f8",
+   "props": {
+    "w": 400,
+    "h": 70,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Hapus Sesi di HP"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a5x3n",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:OblEgVItL3qPL5vz8nnqa",
+   "type": "arrow",
+   "fromId": "shape:ar51",
+   "toId": "shape:f4",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:xNTzPvcgQQ0XHv9V_jcRc",
+   "type": "arrow",
+   "fromId": "shape:ar2",
+   "toId": "shape:f1b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:eTGociIhcdsJhJ_belEGR",
+   "type": "arrow",
+   "fromId": "shape:ar10",
+   "toId": "shape:f3a",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 100,
+   "y": 30,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f3a",
+   "type": "geo",
+   "parentId": "shape:f3",
+   "props": {
+    "w": 420,
+    "h": 90,
+    "geo": "rhombus",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "light-blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Input: nama, akun, lokasi,"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "luas kebun, kata sandi"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a1ssM",
+   "typeName": "shape"
+  },
+  {
+   "x": 110,
+   "y": 130,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f4b",
+   "type": "geo",
+   "parentId": "shape:f4",
+   "props": {
+    "w": 400,
+    "h": 100,
+    "geo": "hexagon",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "violet",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Ambil transaksi milik pengguna"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "(GET /transaksi?user_id=…)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a2ZBj",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:NfDPWTp7qLl7t5EKvkOva",
+   "type": "arrow",
+   "fromId": "shape:ar50",
+   "toId": "shape:f7",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 15,
+   "y": 310,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f5c",
+   "type": "geo",
+   "parentId": "shape:f5",
+   "props": {
+    "w": 190,
+    "h": 120,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Tambah blok"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "→ CREATE (POST)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a349Q",
+   "typeName": "shape"
+  },
+  {
+   "x": 215,
+   "y": 310,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f6d",
+   "type": "geo",
+   "parentId": "shape:f6",
+   "props": {
+    "w": 190,
+    "h": 130,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Ketuk item, ubah nominal / tanggal"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "→ PATCH"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a4QBb",
+   "typeName": "shape"
+  },
+  {
+   "x": 110,
+   "y": 540,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f7e",
+   "type": "geo",
+   "parentId": "shape:f7",
+   "props": {
+    "w": 400,
+    "h": 80,
+    "geo": "oval",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "green",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Kembali ke Beranda: saldo bertambah"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a5THA",
+   "typeName": "shape"
+  },
+  {
+   "x": 110,
+   "y": 605,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f8f",
+   "type": "geo",
+   "parentId": "shape:f8",
+   "props": {
+    "w": 400,
+    "h": 70,
+    "geo": "oval",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "green",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Kembali ke Login (frame 2)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a6eUH",
+   "typeName": "shape"
+  },
+  {
+   "x": 0,
+   "y": 1300,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:legenda",
+   "type": "frame",
+   "props": {
+    "w": 620,
+    "h": 560,
+    "name": "Cara membaca (legenda)",
+    "color": "black"
+   },
+   "parentId": "page:flow",
+   "index": "aCBzi",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:ctc_GCgtjFIHyTrQxsz4q",
+   "type": "arrow",
+   "fromId": "shape:a_login",
+   "toId": "shape:login",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:UMeTXHMkUFPYqIsc6LZq5",
+   "type": "arrow",
+   "fromId": "shape:ar39",
+   "toId": "shape:f8b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 140,
+   "y": 30,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f2a",
+   "type": "geo",
+   "parentId": "shape:f2",
+   "props": {
+    "w": 340,
+    "h": 90,
+    "geo": "rhombus",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "light-blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Input: akun & kata sandi"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a1Ix6",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:_wmtgJb3yPlPdGJerDWNf",
+   "type": "arrow",
+   "fromId": "shape:a_usvc",
+   "toId": "shape:users",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 110,
+   "y": 150,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f3b",
+   "type": "geo",
+   "parentId": "shape:f3",
+   "props": {
+    "w": 260,
+    "h": 120,
+    "geo": "diamond",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "yellow",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Isian valid?"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a2nME",
+   "typeName": "shape"
+  },
+  {
+   "x": 110,
+   "y": 260,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f4c",
+   "type": "geo",
+   "parentId": "shape:f4",
+   "props": {
+    "w": 400,
+    "h": 90,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Hitung saldo + pemasukan & pengeluaran bulan ini"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a3KFQ",
+   "typeName": "shape"
+  },
+  {
+   "x": 215,
+   "y": 310,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f5d",
+   "type": "geo",
+   "parentId": "shape:f5",
+   "props": {
+    "w": 190,
+    "h": 120,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Ketuk blok, ubah"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "→ UPDATE (PATCH)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a4Kir",
+   "typeName": "shape"
+  },
+  {
+   "x": 415,
+   "y": 310,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f6e",
+   "type": "geo",
+   "parentId": "shape:f6",
+   "props": {
+    "w": 190,
+    "h": 130,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Hapus + konfirmasi"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "→ DELETE"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a5wWI",
+   "typeName": "shape"
+  },
+  {
+   "x": 30,
+   "y": 30,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:lg0",
+   "type": "geo",
+   "parentId": "shape:legenda",
+   "props": {
+    "w": 170,
+    "h": 65,
+    "geo": "oval",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "green",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    }
+   },
+   "index": "a12FM",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:cr8wvMsHWfKeXcRXCOvFb",
+   "type": "arrow",
+   "fromId": "shape:ar47",
+   "toId": "shape:f4",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:4BZcohb4lt7DtuEWqnrgn",
+   "type": "arrow",
+   "fromId": "shape:ar15",
+   "toId": "shape:f3g",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 160,
+   "y": 40,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f1a",
+   "type": "geo",
+   "parentId": "shape:f1",
+   "props": {
+    "w": 300,
+    "h": 70,
+    "geo": "oval",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "green",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Buka aplikasi PalmSys"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a1UuW",
+   "typeName": "shape"
+  },
+  {
+   "x": 140,
+   "y": 150,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f2b",
+   "type": "geo",
+   "parentId": "shape:f2",
+   "props": {
+    "w": 340,
+    "h": 100,
+    "geo": "hexagon",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "violet",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Kirim ke fungsi masuk() di Supabase"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "(POST /rest/v1/rpc/masuk)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a2IfI",
+   "typeName": "shape"
+  },
+  {
+   "x": 420,
+   "y": 165,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f3c",
+   "type": "geo",
+   "parentId": "shape:f3",
+   "props": {
+    "w": 180,
+    "h": 90,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 14,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "red",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Tampilkan error di kolom yang salah"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a36FX",
+   "typeName": "shape"
+  },
+  {
+   "x": 110,
+   "y": 380,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f4d",
+   "type": "geo",
+   "parentId": "shape:f4",
+   "props": {
+    "w": 400,
+    "h": 80,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Tampilkan 3 transaksi terakhir & menu"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a4IZn",
+   "typeName": "shape"
+  },
+  {
+   "x": 415,
+   "y": 310,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f5e",
+   "type": "geo",
+   "parentId": "shape:f5",
+   "props": {
+    "w": 190,
+    "h": 120,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Hapus + konfirmasi"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "→ DELETE"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a5LJv",
+   "typeName": "shape"
+  },
+  {
+   "x": 110,
+   "y": 475,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f6f",
+   "type": "geo",
+   "parentId": "shape:f6",
+   "props": {
+    "w": 400,
+    "h": 80,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Total pemasukan & pengeluaran dihitung ulang"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a6BhX",
+   "typeName": "shape"
+  },
+  {
+   "x": 30,
+   "y": 115,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:lg1",
+   "type": "geo",
+   "parentId": "shape:legenda",
+   "props": {
+    "w": 170,
+    "h": 65,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    }
+   },
+   "index": "a3WoA",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:yX6VsUgmvY7X99Q3CmyUe",
+   "type": "arrow",
+   "fromId": "shape:ar16",
+   "toId": "shape:f4b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:QbYlwr7apxOjanesOwkSi",
+   "type": "arrow",
+   "fromId": "shape:ar48",
+   "toId": "shape:f5",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:T10HNkx0Y57521wcawAvL",
+   "type": "arrow",
+   "fromId": "shape:ar22",
+   "toId": "shape:f5d",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:fIKcHZSPKgIXNdK2S61Y0",
+   "type": "arrow",
+   "fromId": "shape:ar23",
+   "toId": "shape:f5e",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:ezpOZTQ8TJDC4FvS0esCq",
+   "type": "arrow",
+   "fromId": "shape:ar27",
+   "toId": "shape:f6b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 160,
+   "y": 150,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f1b",
+   "type": "geo",
+   "parentId": "shape:f1",
+   "props": {
+    "w": 300,
+    "h": 140,
+    "geo": "diamond",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "yellow",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Pertama kali dibuka?"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a2o8v",
+   "typeName": "shape"
+  },
+  {
+   "x": 160,
+   "y": 280,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f2c",
+   "type": "geo",
+   "parentId": "shape:f2",
+   "props": {
+    "w": 300,
+    "h": 130,
+    "geo": "diamond",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "yellow",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Akun & sandi cocok?"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a3blr",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:Nv_wPdY9fQ8u9t9BSsxrm",
+   "type": "arrow",
+   "fromId": "shape:ar10",
+   "toId": "shape:f3b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 60,
+   "y": 300,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f3d",
+   "type": "geo",
+   "parentId": "shape:f3",
+   "props": {
+    "w": 360,
+    "h": 100,
+    "geo": "hexagon",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "violet",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Hash sandi (SHA-256), lalu INSERT ke tabel users"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a4Czo",
+   "typeName": "shape"
+  },
+  {
+   "x": 160,
+   "y": 490,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f4e",
+   "type": "geo",
+   "parentId": "shape:f4",
+   "props": {
+    "w": 300,
+    "h": 150,
+    "geo": "diamond",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "yellow",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Pilih menu"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a5buE",
+   "typeName": "shape"
+  },
+  {
+   "x": 15,
+   "y": 465,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f5f",
+   "type": "geo",
+   "parentId": "shape:f5",
+   "props": {
+    "w": 390,
+    "h": 80,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "red",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Nama blok sama → ditolak database (409)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a6Wfj",
+   "typeName": "shape"
+  },
+  {
+   "x": 110,
+   "y": 585,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f6g",
+   "type": "geo",
+   "parentId": "shape:f6",
+   "props": {
+    "w": 400,
+    "h": 80,
+    "geo": "oval",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "green",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Kembali ke Beranda: saldo ikut berubah"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a7PFE",
+   "typeName": "shape"
+  },
+  {
+   "x": 30,
+   "y": 200,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:lg2",
+   "type": "geo",
+   "parentId": "shape:legenda",
+   "props": {
+    "w": 170,
+    "h": 65,
+    "geo": "diamond",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "yellow",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    }
+   },
+   "index": "a5tlA",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:3wXR1fAB_9j8uSNsSI6B4",
+   "type": "arrow",
+   "fromId": "shape:ar41",
+   "toId": "shape:f8d",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:2ATVIy6taJObwUD-7jugz",
+   "type": "arrow",
+   "fromId": "shape:ar25",
+   "toId": "shape:f5g",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:B19p1mQrNIfZtZt6Qs7Le",
+   "type": "arrow",
+   "fromId": "shape:ar8",
+   "toId": "shape:f2c",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:m1lGSdkncogG2igBcolFK",
+   "type": "arrow",
+   "fromId": "shape:a_kebun",
+   "toId": "shape:bsvc",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "meta": {},
+   "id": "binding:dJcdUapleY8kCdq_iwNF_",
+   "type": "arrow",
+   "fromId": "shape:a_login",
+   "toId": "shape:usvc",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 160,
+   "y": 340,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f1c",
+   "type": "geo",
+   "parentId": "shape:f1",
+   "props": {
+    "w": 300,
+    "h": 90,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Tampilkan Onboarding"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "(3 layar pengenalan)"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a3PKn",
+   "typeName": "shape"
+  },
+  {
+   "x": 100,
+   "y": 445,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f2d",
+   "type": "geo",
+   "parentId": "shape:f2",
+   "props": {
+    "w": 280,
+    "h": 90,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Simpan data pengguna sebagai Sesi di HP"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a5HUB",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:Rk_Ob6L1DD9ng6vkXnp-B",
+   "type": "arrow",
+   "fromId": "shape:ar40",
+   "toId": "shape:f8b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 110,
+   "y": 430,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f3e",
+   "type": "geo",
+   "parentId": "shape:f3",
+   "props": {
+    "w": 260,
+    "h": 120,
+    "geo": "diamond",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "yellow",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Berhasil disimpan?"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a53rX",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:TE0AK5HvNhYPCVgoicH3_",
+   "type": "arrow",
+   "fromId": "shape:a_bsvc",
+   "toId": "shape:blok",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "end"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 160,
+   "y": 580,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f5g",
+   "type": "geo",
+   "parentId": "shape:f5",
+   "props": {
+    "w": 300,
+    "h": 80,
+    "geo": "oval",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "green",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Daftar & ringkasan dimuat ulang"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a7KQ6",
+   "typeName": "shape"
+  },
+  {
+   "x": 20,
+   "y": 690,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:f1_ket",
+   "type": "geo",
+   "parentId": "shape:f1",
+   "props": {
+    "w": 580,
+    "h": 230,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "grey",
+    "labelColor": "black",
+    "fill": "solid",
+    "size": "s",
+    "font": "sans",
+    "align": "start",
+    "verticalAlign": "start",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Penjelasan:"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "Di bagian ini saya membuat aplikasi mengecek dulu apakah PalmSys baru pertama kali dibuka dan kalau iya saya tampilkan 3 layar pengenalan yang bisa dilewati dengan tombol Lewati lalu kalau sudah pernah dibuka Onboarding langsung dilewati dan keduanya berakhir di halaman Login."
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "index": "a7gCA",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:EvyE29UmvxIeB5gVUDtwb",
+   "type": "arrow",
+   "fromId": "shape:ar30",
+   "toId": "shape:f6b",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 30,
+   "y": 285,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:lg3",
+   "type": "geo",
+   "parentId": "shape:legenda",
+   "props": {
+    "w": 170,
+    "h": 65,
+    "geo": "rhombus",
+    "dash": "draw",
+    "growY": 0,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "light-blue",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "sans",
+    "align": "middle",
+    "verticalAlign": "middle",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph"
+      }
+     ]
+    }
+   },
+   "index": "a71Rb",
+   "typeName": "shape"
+  },
+  {
+   "meta": {},
+   "id": "binding:j03UU5kv3TsU59mZPWmNC",
+   "type": "arrow",
+   "fromId": "shape:ar39",
+   "toId": "shape:f8a",
+   "props": {
+    "isPrecise": false,
+    "isExact": false,
+    "normalizedAnchor": {
+     "x": 0.5,
+     "y": 0.5
+    },
+    "snap": "none",
+    "terminal": "start"
+   },
+   "typeName": "binding"
+  },
+  {
+   "x": 0,
+   "y": 440,
+   "rotation": 0,
+   "isLocked": false,
+   "opacity": 1,
+   "meta": {},
+   "id": "shape:blok",
+   "type": "geo",
+   "props": {
+    "w": 540,
+    "h": 270,
+    "geo": "rectangle",
+    "dash": "draw",
+    "growY": 50,
+    "url": "",
+    "scale": 1,
+    "flipX": false,
+    "flipY": false,
+    "color": "green",
+    "labelColor": "black",
+    "fill": "semi",
+    "size": "s",
+    "font": "mono",
+    "align": "start",
+    "verticalAlign": "start",
+    "richText": {
+     "type": "doc",
+     "content": [
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "blok_kebun          (CRUD 1)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "─────────────────────────"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "id            bigint  PK"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "user_id       bigint  FK → users.id"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "nama          text  UNIQUE per user"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "luas_ha       numeric(6,2)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "jumlah_pokok  int"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "tahun_tanam   int (1950–2100)"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "catatan       text"
+        }
+       ]
+      },
+      {
+       "type": "paragraph",
+       "content": [
+        {
+         "type": "text",
+         "text": "created_at    timestamptz"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "parentId": "page:page",
+   "index": "a7plU",
+   "typeName": "shape"
+  }
+ ]
+}
