@@ -2,6 +2,7 @@ package com.example.najwan_2tif.palmsys.supabase
 
 import com.example.najwan_2tif.BuildConfig
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
 import okhttp3.MediaType.Companion.toMediaType
 import okhttp3.OkHttpClient
@@ -34,6 +35,16 @@ object SupabaseClient {
     /** Tidak perlu membalas data (dipakai saat register, karena tabel users tidak boleh dibaca). */
     const val TANPA_BALASAN = "return=minimal"
 
+    /**
+     * Coba ulang otomatis (berjalan di belakang layar, tidak terlihat oleh pengguna).
+     * Kalau koneksi putus sebentar atau server sedang sibuk (kode 429/5xx), permintaan
+     * dikirim lagi maksimal [COBA_ULANG] kali dengan jeda yang makin lama (0,5 dtk lalu 1 dtk).
+     * POST tidak dicoba ulang supaya data tidak tersimpan dobel.
+     */
+    private const val COBA_ULANG = 2
+    private const val JEDA_AWAL_MS = 500L
+    private val METODE_AMAN = setOf("GET", "PATCH", "DELETE")
+
     suspend fun get(path: String): String = kirim("GET", path, null)
 
     suspend fun post(path: String, data: JSONObject, prefer: String = BALAS_DATA): String =
@@ -57,16 +68,33 @@ object SupabaseClient {
             .method(metode, isi?.toRequestBody(JSON))
             .build()
 
-        try {
-            http.newCall(permintaan).execute().use { respon ->
-                val teks = respon.body?.string().orEmpty()
-                if (!respon.isSuccessful) throw SupabaseException(respon.code, pesanError(teks))
-                teks
+        kirimDenganCobaUlang(permintaan, bolehUlang = metode in METODE_AMAN)
+    }
+
+    private suspend fun kirimDenganCobaUlang(permintaan: Request, bolehUlang: Boolean): String {
+        var percobaan = 0
+        while (true) {
+            try {
+                return http.newCall(permintaan).execute().use { respon ->
+                    val teks = respon.body?.string().orEmpty()
+                    if (!respon.isSuccessful) throw SupabaseException(respon.code, pesanError(teks))
+                    teks
+                }
+            } catch (e: Exception) {
+                val gagal = when (e) {
+                    is SupabaseException -> e
+                    is IOException -> SupabaseException(0, "Tidak bisa terhubung ke server. Periksa koneksi internet.")
+                    else -> throw e
+                }
+                if (!bolehUlang || percobaan >= COBA_ULANG || !bisaDicobaLagi(gagal.kode)) throw gagal
+                delay(JEDA_AWAL_MS shl percobaan)
+                percobaan++
             }
-        } catch (e: IOException) {
-            throw SupabaseException(0, "Tidak bisa terhubung ke server. Periksa koneksi internet.")
         }
     }
+
+    /** 0 = koneksi putus, 429 = terlalu banyak permintaan, 5xx = server sedang bermasalah. */
+    private fun bisaDicobaLagi(kode: Int): Boolean = kode == 0 || kode == 429 || kode >= 500
 
     /** Supabase membalas error dalam bentuk {"code": "...", "message": "..."}. */
     private fun pesanError(teks: String): String =
